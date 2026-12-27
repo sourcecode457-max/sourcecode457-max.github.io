@@ -43,7 +43,7 @@ REFRESH THE COUNTS (map, categories, fill rates)
 
 REFRESH THE SENIOR CARE COUNTS
   These come from the zip run's MongoDB (read-only), with the same senior filter as the zip viewer.
-  1. Start MongoDB:   D:\projects\cms_mongo\start_mongo.bat
+  1. Start MongoDB:   run start_mongo.bat in the cms_mongo project
   2. From the facility-master folder:
        py -3 site_senior_counts.py --wait 180 --site-data <this folder>\data
      Add --shutdown only if you started MongoDB yourself just for this.
