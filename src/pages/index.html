@@ -3,15 +3,16 @@
         <div>
           <p class="eyebrow">US healthcare facility data</p>
           <h1>Structured US Healthcare Facility Data, Ready for Your Workflow</h1>
-          <p class="lead">Facility datasets, data matching, and custom web research for healthcare directories and data teams.</p>
+          <p class="lead">Senior care and healthcare facility datasets, data matching, and custom web research for directories and data teams.</p>
           <div class="actions">
             <a class="button primary" href="{{root}}sample-dataset.html#download">Download Free Sample</a>
             <a class="button" href="{{root}}contact.html?intent=custom">Discuss a Custom Dataset</a>
           </div>
           <ul class="hero-points">
-            <li>{{icon:check}} Delivered as CSV, Excel, or JSON</li>
-            <li>{{icon:check}} Free 100-record sample to download and check</li>
+            <li>{{icon:check}} {{senior_total}} senior care listings: assisted living, nursing homes, hospice, and more</li>
             <li>{{icon:check}} {{all_listings}} listings collected, {{total_records}} organised and linked to an NPI</li>
+            <li>{{icon:check}} Free 100-record sample to download and check</li>
+            <li>{{icon:check}} Delivered as CSV, Excel, or JSON</li>
           </ul>
         </div>
         <figure class="preview-card" aria-label="Preview of the dataset layout">
@@ -32,11 +33,30 @@
       <div class="shell">
         <h2 class="sr-only">The database in numbers</h2>
         {{stats}}
-        <p class="note note-flush">Counts taken on {{counted_on}}. Senior care adds {{senior_total}} listings. <a href="{{root}}healthcare-data.html#categories">See counts for every category</a>.</p>
+        <p class="note note-flush">Counts taken on {{counted_on}}. <a href="{{root}}healthcare-data.html#categories">See counts for every category</a>.</p>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section id="senior-care" class="section section-alt">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured dataset</p>
+            <h2>Senior care: {{senior_total}} listings</h2>
+          </div>
+          <a class="card-link" href="{{root}}healthcare-data.html#senior-care">Senior care details</a>
+        </div>
+        <p class="section-lead">Assisted living, independent living and retirement communities, memory care, nursing homes, hospice, and senior centers, collected from Google Maps.</p>
+        {{senior_table}}
+        <p class="note">Counts taken on {{senior_counted_on}}. This count includes listings with no NPI link, because many senior living communities do not have an NPI.</p>
+        <div class="actions">
+          <a class="button primary" href="{{root}}contact.html?intent=custom">Ask About Senior Care Data</a>
+          <a class="button" href="{{root}}sample-dataset.html#download">Download Free Sample</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="shell">
         <div class="section-head">
           <h2>Coverage by state</h2>
@@ -47,7 +67,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="shell">
         <h2>Who this helps</h2>
         <p class="section-lead">Teams that need facility records in a consistent shape, without building the collection and cleaning work in house.</p>
@@ -76,7 +96,7 @@
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="shell">
         <h2>What you can get</h2>
         <ul class="cards cards-3">
@@ -102,7 +122,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="shell">
         <h2>Why teams use structured facility data</h2>
         <ul class="cards cards-3">
@@ -122,7 +142,7 @@
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="shell">
         <h2>How the data is prepared</h2>
         <p class="section-lead">The same steps apply to the facility dataset and to custom projects.</p>
@@ -137,18 +157,28 @@
       </div>
     </section>
 
-    <section class="section">
+    <section id="pricing" class="section section-alt">
       <div class="shell">
         <div class="section-head">
-          <h2>Pricing</h2>
+          <div>
+            <p class="eyebrow">Simple pricing</p>
+            <h2>Three sizes, from $199</h2>
+          </div>
           <a class="card-link" href="{{root}}healthcare-data.html#pricing">Full pricing details</a>
         </div>
+        <p class="section-lead">Pick by how many records you need. Check the free 100-record sample first.</p>
         {{pricing_cards}}
+        <ul class="price-strip">
+          <li>{{icon:check}} Free 100-record sample first</li>
+          <li>{{icon:check}} Senior care data available in every size</li>
+          <li>{{icon:check}} Field guide with every delivery</li>
+          <li>{{icon:check}} Custom quote for add-ons</li>
+        </ul>
         <p class="note">Prices cover basic data. Website data and insurance data cost extra. A <a href="{{root}}sample-dataset.html#download">free 100-record sample</a> is available before you buy.</p>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="shell">
         <div class="callout">
           <h2>What the price covers</h2>

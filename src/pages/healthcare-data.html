@@ -13,7 +13,7 @@
         <dl class="summary">
           <div><dt>Format</dt><dd>CSV, Excel, or JSON. Large deliveries come as a ZIP archive.</dd></div>
           <div><dt>Coverage</dt><dd>{{all_listings}} facility listings collected. {{total_records}} of them are organised: cleaned, deduplicated, and linked to an NPI, in {{states_with_records}} states counting DC. Coverage differs by state and is not complete. See the <a href="#coverage">map</a>.</dd></div>
-          <div><dt>Categories</dt><dd>{{categories_listed}} categories have 1,000 or more organised records. Senior care has {{senior_total}} listings. See the <a href="#categories">category counts</a> and <a href="#senior-care">senior care</a>.</dd></div>
+          <div><dt>Categories</dt><dd>{{categories_listed}} categories have 1,000 or more organised records. Senior care has {{senior_total}} listings. See <a href="#senior-care">senior care</a> and the <a href="#categories">category counts</a>.</dd></div>
           <div><dt>Fields</dt><dd>Name, category, address, phone, website, NPI, and more. See <a href="#fields">fields and how often each is filled</a>.</dd></div>
           <div><dt>Sources</dt><dd>Google Maps listings, matched to the NPPES NPI registry and to CMS provider files. Source notes come with each delivery.</dd></div>
           <div><dt>Freshness</dt><dd>Counts on this page were taken on {{counted_on}}. The data is a point-in-time record, not a live feed.</dd></div>
@@ -22,7 +22,21 @@
       </div>
     </section>
 
-    <section id="coverage" class="section section-alt">
+    <section id="senior-care" class="section section-alt">
+      <div class="shell">
+        <p class="eyebrow">Featured dataset</p>
+        <h2>Senior care: {{senior_total}} listings</h2>
+        <p class="section-lead">Assisted living, independent living and retirement communities, memory care, nursing homes, hospice, and senior centers. This count includes listings with no NPI link, because many senior living communities do not have an NPI.</p>
+        {{senior_table}}
+        <p class="note">Counts taken on {{senior_counted_on}}. Category names are the labels used on Google Maps. Memory care and independent living communities appear under these labels.</p>
+        <div class="actions">
+          <a class="button primary" href="{{root}}contact.html?intent=custom">Ask About Senior Care Data</a>
+          <a class="button" href="{{root}}sample-dataset.html#download">Download Free Sample</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="coverage" class="section">
       <div class="shell">
         <h2>Coverage by state</h2>
         <p class="section-lead">Number of facility listings with an NPI link in each state. Darker tiles have more records. The map shows counts only.</p>
@@ -31,21 +45,12 @@
       </div>
     </section>
 
-    <section id="categories" class="section">
+    <section id="categories" class="section section-alt">
       <div class="shell">
         <h2>Categories and record counts</h2>
         <p class="section-lead">The {{categories_listed}} categories with 1,000 or more records, largest first. Together they hold {{records_in_listed_categories}} of the {{total_records}} records. Each listing is counted once, under its main category.</p>
         {{category_table}}
         <p class="note">Category names are the labels used on the source listings. Smaller categories are available on request. <a href="{{root}}contact.html?intent=custom">Ask about a category</a>.</p>
-      </div>
-    </section>
-
-    <section id="senior-care" class="section section-alt">
-      <div class="shell">
-        <h2>Senior care listings</h2>
-        <p class="section-lead">{{senior_total}} senior care listings: assisted living, independent living and retirement communities, memory care, nursing homes, hospice, and senior centers. This count includes listings with no NPI link, because many senior living communities do not have an NPI.</p>
-        {{senior_table}}
-        <p class="note">Counts taken on {{senior_counted_on}}. Category names are the labels used on Google Maps. Memory care and independent living communities appear under these labels.</p>
       </div>
     </section>
 

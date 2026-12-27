@@ -9,21 +9,46 @@
       "price": "$199",
       "size": "Up to 10,000 records, or one category",
       "detail": "One facility category for the geography you choose.",
-      "volume": "up-to-10k"
+      "volume": "up-to-10k",
+      "badge": "Starter",
+      "per_record": "About 2 cents a record at 10,000 records",
+      "features": [
+        "One category, any states you choose",
+        "Basic data: Google Maps listing with NPI or CMS match",
+        "CSV, Excel, or JSON",
+        "Field guide and counts summary"
+      ]
     },
     {
       "name": "Multi-Category",
       "price": "$999",
       "size": "Up to 100,000 records",
       "detail": "Several facility categories in one delivery.",
-      "volume": "up-to-100k"
+      "volume": "up-to-100k",
+      "badge": "Several categories",
+      "per_record": "About 1 cent a record at 100,000 records",
+      "featured": true,
+      "features": [
+        "Mix categories, for example all senior care",
+        "Basic data: Google Maps listing with NPI or CMS match",
+        "CSV, Excel, or JSON",
+        "Field guide and counts summary"
+      ]
     },
     {
       "name": "Full Database",
       "price": "$2,999",
       "size": "500,000+ records",
       "detail": "Every category in the NPI-linked database.",
-      "volume": "up-to-500k"
+      "volume": "up-to-500k",
+      "badge": "Entire database",
+      "per_record": "Under 1 cent a record",
+      "features": [
+        "All 599,919 organised records",
+        "Basic data: Google Maps listing with NPI or CMS match",
+        "CSV, Excel, or JSON, sent as a ZIP",
+        "Field guide and counts summary"
+      ]
     }
   ],
   "pages": [

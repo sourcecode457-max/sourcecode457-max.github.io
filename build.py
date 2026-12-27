@@ -160,6 +160,13 @@ def load_config() -> dict[str, Any]:
         for key in ("name", "price", "size", "detail", "volume"):
             if not isinstance(tier.get(key), str) or not tier[key]:
                 raise BuildError(f"site.json: a pricing entry is missing '{key}'.")
+        features = tier.get("features", [])
+        if not isinstance(features, list) or not all(isinstance(item, str) and item for item in features):
+            raise BuildError(f"site.json: 'features' of the pricing entry '{tier['name']}' must be a list of text lines.")
+        if not isinstance(tier.get("badge", ""), str) or not isinstance(tier.get("per_record", ""), str):
+            raise BuildError(f"site.json: 'badge' and 'per_record' of the pricing entry '{tier['name']}' must be text.")
+        if not isinstance(tier.get("featured", False), bool):
+            raise BuildError(f"site.json: 'featured' of the pricing entry '{tier['name']}' must be true or false.")
     return config
 
 
@@ -324,18 +331,25 @@ def render_preview(header: list[str], rows: list[list[str]]) -> str:
     return render_table(wanted, [[row[i] for i in indexes] for row in rows[:4]], "Four rows from the free sample", "data-table")
 
 
-def render_pricing(tiers: list[dict[str, str]], root: str) -> str:
+def render_pricing(tiers: list[dict[str, Any]], root: str) -> str:
+    """Price cards. Optional per tier: badge, per_record, features (list), featured (the dark card)."""
     cards = []
     for tier in tiers:
+        featured = bool(tier.get("featured", False))
+        badge = f'<span class="price-badge">{esc(tier["badge"])}</span>' if tier.get("badge") else ""
+        per_record = f'<p class="price-per">{esc(tier["per_record"])}</p>' if tier.get("per_record") else ""
+        features = "".join(f"<li>{icon('check')}<span>{esc(item)}</span></li>" for item in tier.get("features", []))
+        feature_list = f'<ul class="price-features">{features}</ul>' if features else ""
+        button_class = "button primary" if featured else "button"
         cards.append(
-            '<li class="card price-card">'
-            f'<h3>{esc(tier["name"])}</h3>'
-            f'<p class="price">{esc(tier["price"])}</p>'
+            f'<li class="card price-card{" price-card-featured" if featured else ""}">'
+            f'{badge}<h3>{esc(tier["name"])}</h3>'
+            f'<p class="price">{esc(tier["price"])}</p>{per_record}'
             f'<p class="price-size">{esc(tier["size"])}</p>'
-            f'<p>{esc(tier["detail"])}</p>'
-            f'<a class="button" href="{root}contact.html?intent=custom&amp;volume={esc(tier["volume"])}">Request a Quote</a>'
+            f'<p class="price-detail">{esc(tier["detail"])}</p>{feature_list}'
+            f'<a class="{button_class}" href="{root}contact.html?intent=custom&amp;volume={esc(tier["volume"])}">Request a Quote</a>'
             "</li>")
-    return f'<ul class="cards cards-3">{"".join(cards)}</ul>'
+    return f'<ul class="cards cards-3 price-cards">{"".join(cards)}</ul>'
 
 
 def render_stats(totals: dict[str, Any]) -> str:
