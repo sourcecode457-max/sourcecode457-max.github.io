@@ -84,15 +84,13 @@ git push origin main
 To host this as a project site instead (for example `username.github.io/data-site/`), set `base_url` and
 `base_path` in `site.json` (`"/data-site/"`) and rebuild. Page links are relative and keep working.
 
-## Before launch: placeholders to fill
+## Placeholders
 
-`python build.py` lists every placeholder that is left. Today there are three, all in `src/pages/healthcare-data.html`:
+`python build.py` lists every placeholder that is left. Today there are none. To mark something that still needs
+a fact, write `<span class="ph">[PLACEHOLDER: what is needed]</span>` in a page; the build reports it.
 
-| Placeholder |
-|---|
-| Collection period of the listings |
-| Confirm the "Other fields" list against the delivery file |
-| Whether each price is one-time, the licence terms, and what refreshes cost |
+Three facts are not stated on the site and are agreed with each buyer instead: the collection period of the
+listings, whether a price is a one-time purchase, and the licence and refresh terms.
 
 ## The free sample
 
