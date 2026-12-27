@@ -38,7 +38,7 @@
         <a href="data-processing.html">Data Processing</a>
         <a href="sample-dataset.html">Sample Dataset</a>
         <a href="about.html">About</a>
-        <a class="button primary small" href="contact.html?intent=sample">Request a Sample</a>
+        <a class="button primary small" href="contact.html?intent=custom">Request a Quote</a>
       </nav>
     </div>
   </header>
@@ -48,22 +48,22 @@
       <div class="shell">
         <p class="eyebrow">Product</p>
         <h1>US Healthcare Facility Dataset</h1>
-        <p class="lead">A structured dataset of US healthcare facility listings, each linked to an NPI. Filter it by category and state. It comes with field definitions, source notes, and a last-checked date.</p>
+        <p class="lead">1,474,909 US healthcare facility listings collected, with 599,919 of them organised and linked to an NPI. Filter by category and state. Field definitions and source notes come with every delivery.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="shell">
         <h2>At a glance</h2>
-        <ul class="stats"><li class="stat"><span class="stat-value">599,919</span><span class="stat-label">facility listings with an NPI link</span></li><li class="stat"><span class="stat-value">390,312</span><span class="stat-label">distinct NPIs across those listings</span></li><li class="stat"><span class="stat-value">51</span><span class="stat-label">states with records, counting DC</span></li><li class="stat"><span class="stat-value">73</span><span class="stat-label">categories with 1,000 or more records</span></li></ul>
+        <ul class="stats"><li class="stat"><span class="stat-value">1,474,909</span><span class="stat-label">facility listings collected</span></li><li class="stat"><span class="stat-value">599,919</span><span class="stat-label">organised and linked to an NPI</span></li><li class="stat"><span class="stat-value">51</span><span class="stat-label">states with records, counting DC</span></li><li class="stat"><span class="stat-value">73</span><span class="stat-label">categories with 1,000 or more records</span></li></ul>
         <dl class="summary">
-          <div><dt>Format</dt><dd>CSV or Excel. Custom delivery formats can be discussed.</dd></div>
-          <div><dt>Coverage</dt><dd>599,919 facility listings with an NPI link, in 51 states counting DC. Coverage differs by state and is not complete. See the <a href="#coverage">map</a>.</dd></div>
-          <div><dt>Categories</dt><dd>73 categories have 1,000 or more records. See the <a href="#categories">category counts</a>.</dd></div>
+          <div><dt>Format</dt><dd>CSV, Excel, or JSON. Large deliveries come as a ZIP archive.</dd></div>
+          <div><dt>Coverage</dt><dd>1,474,909 facility listings collected. 599,919 of them are organised: cleaned, deduplicated, and linked to an NPI, in 51 states counting DC. Coverage differs by state and is not complete. See the <a href="#coverage">map</a>.</dd></div>
+          <div><dt>Categories</dt><dd>73 categories have 1,000 or more organised records. Senior care has 82,463 listings. See the <a href="#categories">category counts</a> and <a href="#senior-care">senior care</a>.</dd></div>
           <div><dt>Fields</dt><dd>Name, category, address, phone, website, NPI, and more. See <a href="#fields">fields and how often each is filled</a>.</dd></div>
-          <div><dt>Sources</dt><dd>Public business listings, matched to the NPPES NPI registry and to CMS provider files. Source notes come with each delivery.</dd></div>
+          <div><dt>Sources</dt><dd>Google Maps listings, matched to the NPPES NPI registry and to CMS provider files. Source notes come with each delivery.</dd></div>
           <div><dt>Freshness</dt><dd>Counts on this page were taken on 2026-12-27. <span class="ph">[PLACEHOLDER: collection period of the listings]</span></dd></div>
-          <div><dt>Pilot</dt><dd>A paid, limited-scope sample dataset with an agreed category, geography, fields, and acceptance criteria.</dd></div>
+          <div><dt>Sample</dt><dd>Free: 100 full records to check. <a href="sample-dataset.html#download">Download the sample</a>.</dd></div>
         </dl>
       </div>
     </section>
@@ -86,7 +86,16 @@
       </div>
     </section>
 
-    <section id="fields" class="section section-alt">
+    <section id="senior-care" class="section section-alt">
+      <div class="shell">
+        <h2>Senior care listings</h2>
+        <p class="section-lead">82,463 senior care listings: assisted living, independent living and retirement communities, memory care, nursing homes, hospice, and senior centers. This count includes listings with no NPI link, because many senior living communities do not have an NPI.</p>
+        <div class="table-wrap table-narrow"><table class="data-table"><caption class="sr-only">Senior care records per category</caption><thead><tr><th scope="col">Category</th><th scope="col" class="num">Records</th><th scope="col"><span class="sr-only">Relative size</span></th></tr></thead><tbody><tr><th scope="row">Assisted living facility</th><td class="num">35,862</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="100.0" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Nursing home</th><td class="num">18,096</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="50.5" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Hospice</th><td class="num">13,089</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="36.5" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Senior citizen center</th><td class="num">6,026</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="16.8" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Retirement community</th><td class="num">5,666</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="15.8" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Retirement home</th><td class="num">3,700</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="10.3" height="8" rx="4" fill="#0f766e"/></svg></td></tr><tr><th scope="row">Other senior care categories</th><td class="num">24</td><td class="bar-cell"><svg class="bar-svg" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="8" rx="4" fill="#e3e9f0"/><rect width="0.1" height="8" rx="4" fill="#0f766e"/></svg></td></tr></tbody></table></div>
+        <p class="note">Counts taken on 2026-12-27. Category names are the labels used on Google Maps. Memory care and independent living communities appear under these labels.</p>
+      </div>
+    </section>
+
+    <section id="fields" class="section">
       <div class="shell">
         <h2>Fields and how often each is filled</h2>
         <p class="section-lead">Measured on all 599,919 records on 2026-12-27. A blank value counts as not filled.</p>
@@ -115,27 +124,45 @@
       </div>
     </section>
 
-    <section id="pricing" class="section">
+    <section id="pricing" class="section section-alt">
       <div class="shell">
         <h2>Pricing</h2>
         <p class="section-lead">Three sizes, priced in US dollars.</p>
-        <ul class="cards cards-3"><li class="card price-card"><h3>Single Category</h3><p class="price">$199</p><p class="price-size">Up to 10,000 records, or one category</p><p>One facility category for the geography you choose.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-10k">Request a Sample</a></li><li class="card price-card"><h3>Multi-Category</h3><p class="price">$999</p><p class="price-size">Up to 100,000 records</p><p>Several facility categories in one delivery.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-100k">Request a Sample</a></li><li class="card price-card"><h3>Full Database</h3><p class="price">$2,999</p><p class="price-size">500,000+ records</p><p>Every category in the NPI-linked database.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-500k">Request a Sample</a></li></ul>
+        <ul class="cards cards-3"><li class="card price-card"><h3>Single Category</h3><p class="price">$199</p><p class="price-size">Up to 10,000 records, or one category</p><p>One facility category for the geography you choose.</p><a class="button" href="contact.html?intent=custom&amp;volume=up-to-10k">Request a Quote</a></li><li class="card price-card"><h3>Multi-Category</h3><p class="price">$999</p><p class="price-size">Up to 100,000 records</p><p>Several facility categories in one delivery.</p><a class="button" href="contact.html?intent=custom&amp;volume=up-to-100k">Request a Quote</a></li><li class="card price-card"><h3>Full Database</h3><p class="price">$2,999</p><p class="price-size">500,000+ records</p><p>Every category in the NPI-linked database.</p><a class="button" href="contact.html?intent=custom&amp;volume=up-to-500k">Request a Quote</a></li></ul>
         <p class="note"><span class="ph">[PLACEHOLDER: confirm whether each price is a one-time purchase, what licence terms apply, and what refreshes cost]</span></p>
-        <p class="note">Not sure which size fits? Start with a paid pilot: a limited-scope sample with an agreed category, geography, fields, and acceptance criteria.</p>
+        <div class="two-col price-notes">
+          <div>
+            <h3>Basic data, included in these prices</h3>
+            <ul class="check-list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Google Maps listing: name, category, address, phone, website, map link</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> NPI match from the NPPES registry, or CMS match from CMS provider files</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Senior living listing data from Google Maps</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Add-ons, priced separately</h3>
+            <ul class="check-list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg> Website data: details read from the facility's own website</li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg> Insurance data</li>
+            </ul>
+            <p class="note">The free 100-record sample shows the full range, so you can see what each part adds. <a href="sample-dataset.html#download">Download the sample</a>.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section">
       <div class="shell two-col">
         <div>
           <h2>Formats and delivery</h2>
           <ul class="check-list">
-            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> CSV in UTF-8, or Excel</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> CSV in UTF-8, Excel, or JSON</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Sent as one file, or as a ZIP archive for large deliveries</li>
             <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Identifiers and ZIP codes kept as text</li>
             <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Field dictionary with each delivery</li>
             <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Counts summary: records delivered, by category and by state</li>
           </ul>
-          <p class="note">Other delivery formats can be discussed.</p>
+          <p class="note">Tell us which format you want when you order.</p>
         </div>
         <div>
           <h2>Known limitations</h2>
@@ -154,11 +181,11 @@
     <section class="cta-band">
       <div class="shell cta-row">
         <div>
-          <h2>Request a sample for your category</h2>
-          <p>Tell us the category, geography, and fields you need.</p>
+          <h2>Check the data first</h2>
+          <p>Download the free 100-record sample, then tell us the categories and states you need.</p>
         </div>
         <div class="actions">
-          <a class="button primary" href="contact.html?intent=sample">Request a Sample</a>
+          <a class="button primary" href="sample-dataset.html#download">Download Free Sample</a>
           <a class="button on-dark" href="contact.html?intent=custom">Discuss a Custom Dataset</a>
         </div>
       </div>
@@ -170,7 +197,7 @@
     <div class="shell footer-grid">
       <div>
         <p class="footer-brand">Healthcare Facility Data</p>
-        <p>US healthcare facility datasets and custom data processing, delivered as CSV or Excel.</p>
+        <p>US healthcare facility datasets and custom data processing, delivered as CSV, Excel, or JSON.</p>
       </div>
       <nav aria-label="Footer">
         <a href="index.html">Home</a>

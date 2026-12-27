@@ -78,6 +78,18 @@ STATE_TILES: dict[str, tuple[int, int]] = {
 # Light to dark teal. The last two steps carry white text, the first three carry navy text.
 MAP_RAMP = ("#d9f0ed", "#a8dcd5", "#6cc0b6", "#177a71", "#0b4f4a")
 MAP_TEXT = ("#0b1f3a", "#0b1f3a", "#0b1f3a", "#ffffff", "#ffffff")
+SAMPLE_ROWS_SHOWN = 15
+SAMPLE_ZIP = "sample-100-records.zip"
+# What each match level means. The wording follows the notes in the matching tool.
+MATCH_LEVELS: dict[str, tuple[str, str]] = {
+    "address + phone + name": ("Address, phone and name all agree.",
+                               "Strongest link. The listing and the registry record are the same organisation."),
+    "address + name": ("Address and name agree. The phone differs or is missing on one side.",
+                       "Same organisation. Check the phone before you rely on it."),
+    "address + phone": ("Address and phone agree. The name differs.",
+                        "Often a clinician or a unit inside the organisation at that address. Treat the identifier as the "
+                        "parent organisation's, not the listing's own, and check by hand before use."),
+}
 FIELD_LABELS = {
     "name": "facility_name", "type": "facility_type", "address": "street_address", "city": "city", "state": "state",
     "zip": "zip", "phone": "phone", "website": "website", "npi": "npi", "cms_certification_number": "cms_certification_number",
@@ -95,6 +107,8 @@ class Inputs:
     categories: list[tuple[str, int]]
     states: dict[str, int]
     completeness: list[tuple[str, int, int]]
+    senior: list[tuple[str, int]]
+    senior_totals: dict[str, Any]
 
 
 class BuildError(Exception):
@@ -169,7 +183,7 @@ def load_inputs() -> Inputs:
         totals = json.loads((DATA / "totals.json").read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as err:
         raise BuildError(f"data/totals.json could not be read: {err}. Run the count script again.") from err
-    for key in ("records", "distinct_npis", "states_with_records", "categories_listed", "records_in_listed_categories"):
+    for key in ("all_listings", "records", "distinct_npis", "states_with_records", "categories_listed", "records_in_listed_categories"):
         if not isinstance(totals.get(key), int):
             raise BuildError(f"data/totals.json: '{key}' is missing or is not a whole number.")
     if not isinstance(totals.get("counted_on"), str):
@@ -180,6 +194,19 @@ def load_inputs() -> Inputs:
     completeness = [(field, to_count(filled, f"field-completeness.csv '{field}'"), to_count(total, f"field-completeness.csv '{field}'"))
                     for field, filled, total in field_rows]
 
+    _, senior_rows = read_csv(DATA / "senior-counts.csv")
+    senior = [(name, to_count(count, f"senior-counts.csv '{name}'")) for name, count in senior_rows]
+    try:
+        senior_totals = json.loads((DATA / "senior-totals.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as err:
+        raise BuildError(f"data/senior-totals.json could not be read: {err}. Run the senior count script again.") from err
+    if not isinstance(senior_totals.get("senior_records"), int) or not isinstance(senior_totals.get("counted_on"), str):
+        raise BuildError("data/senior-totals.json: 'senior_records' or 'counted_on' is missing.")
+    if sum(count for _name, count in senior) != senior_totals["senior_records"]:
+        raise BuildError("Senior category counts do not add up to 'senior_records' in senior-totals.json. Run the senior count script again.")
+    if totals["records"] > totals["all_listings"]:
+        raise BuildError("totals.json: 'records' is larger than 'all_listings'. Run the count script again.")
+
     unknown = sorted(set(states) - set(STATE_TILES))
     missing = sorted(set(STATE_TILES) - set(states))
     if unknown or missing:
@@ -188,7 +215,8 @@ def load_inputs() -> Inputs:
         raise BuildError(f"State counts add up to {sum(states.values()):,}, but totals.json says {totals['records']:,}. Run the count script again.")
     if sum(count for _name, count in categories) != totals["records_in_listed_categories"]:
         raise BuildError("Category counts do not add up to 'records_in_listed_categories' in totals.json. Run the count script again.")
-    return Inputs(config, layout_path.read_text(encoding="utf-8"), pages, sample_header, sample_rows, totals, categories, states, completeness)
+    return Inputs(config, layout_path.read_text(encoding="utf-8"), pages, sample_header, sample_rows, totals, categories, states, completeness,
+                  senior, senior_totals)
 
 
 # === LOGIC ===
@@ -229,11 +257,71 @@ def render_table(header: list[str], rows: list[list[str]], caption: str, css_cla
             f"<thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table>")
 
 
+def sample_zip_size() -> str:
+    path = DATA / SAMPLE_ZIP
+    if not path.is_file():
+        raise BuildError(f"Missing file: data/{SAMPLE_ZIP}. Build the public sample again (see HOW_TO_RUN.txt).")
+    return f"{path.stat().st_size / 1_000_000:.1f} MB"
+
+
+def render_field_guide(header: list[str], rows: list[list[str]]) -> str:
+    """One row per column of the sample file: meaning, a real example, how many sample records have it filled."""
+    guide_header, guide_rows = read_csv(DATA / "sample-field-guide.csv")
+    if guide_header != ["field", "meaning", "source", "note"]:
+        raise BuildError("data/sample-field-guide.csv must have the columns field, meaning, source, note.")
+    guide = {row[0]: row for row in guide_rows}
+    missing = [name for name in header if name not in guide]
+    extra = [name for name in guide if name not in header]
+    if missing or extra:
+        raise BuildError(f"sample-field-guide.csv does not match the sample columns. Missing: {missing}. Not in the sample: {extra}.")
+    body = []
+    for index, name in enumerate(header):
+        values = [row[index] for row in rows]
+        filled = sum(1 for value in values if value.strip())
+        example = next((value for value in values if value.strip()), "")
+        if len(example) > 48:
+            example = example[:45] + "..."
+        _field, meaning, source, note = guide[name]
+        note_html = f'<br><span class="muted">{esc(note)}</span>' if note else ""
+        body.append(
+            f'<tr><th scope="row"><code>{esc(name)}</code></th><td>{esc(meaning)}{note_html}</td>'
+            f'<td><code>{esc(example)}</code></td><td class="num">{filled} of {len(rows)}</td><td>{esc(source)}</td></tr>')
+    return ('<div class="table-wrap"><table class="data-table"><caption class="sr-only">Meaning, example and fill count of each column in the sample file</caption>'
+            '<thead><tr><th scope="col">Field</th><th scope="col">What it means</th><th scope="col">Example from the sample</th>'
+            f'<th scope="col" class="num">Filled</th><th scope="col">Source</th></tr></thead><tbody>{"".join(body)}</tbody></table></div>')
+
+
+def render_match_levels(header: list[str], rows: list[list[str]]) -> str:
+    """Match levels with their meaning and how many sample records carry each, for the NPI link and the CMS link."""
+    npi_index, cms_index = header.index("npi_match_level"), header.index("cms_match_level")
+    npi_counts: dict[str, int] = {}
+    cms_counts: dict[str, int] = {}
+    for row in rows:
+        npi_counts[row[npi_index]] = npi_counts.get(row[npi_index], 0) + 1
+        cms_counts[row[cms_index]] = cms_counts.get(row[cms_index], 0) + 1
+    levels = list(MATCH_LEVELS) + sorted(level for level in {*npi_counts, *cms_counts} if level and level not in MATCH_LEVELS)
+    body = []
+    for level in levels:
+        agrees, use = MATCH_LEVELS.get(level, ("Not described yet.", "Ask us before you rely on this level."))
+        body.append(f'<tr><th scope="row"><code>{esc(level)}</code></th><td>{esc(agrees)}</td><td>{esc(use)}</td>'
+                    f'<td class="num">{npi_counts.get(level, 0)}</td><td class="num">{cms_counts.get(level, 0)}</td></tr>')
+    blank_npi, blank_cms = npi_counts.get("", 0), cms_counts.get("", 0)
+    if blank_npi or blank_cms:
+        body.append('<tr><th scope="row"><span class="empty">(blank)</span></th><td>No match was found.</td>'
+                    f'<td>The record has no identifier of this kind.</td><td class="num">{blank_npi}</td><td class="num">{blank_cms}</td></tr>')
+    return ('<div class="table-wrap"><table class="data-table"><caption class="sr-only">Match levels, their meaning, and counts in the sample</caption>'
+            '<thead><tr><th scope="col">Match level</th><th scope="col">What agreed</th><th scope="col">How to use it</th>'
+            '<th scope="col" class="num">NPI links in sample</th><th scope="col" class="num">CMS links in sample</th></tr></thead>'
+            f'<tbody>{"".join(body)}</tbody></table></div>')
+
+
 def render_preview(header: list[str], rows: list[list[str]]) -> str:
-    wanted = ["facility_name", "facility_type", "state", "match_status"]
+    wanted = ["facility_name", "google_category", "npi", "ccn"]
+    missing = [name for name in wanted if name not in header]
+    if missing:
+        raise BuildError(f"data/sample-facilities.csv is missing the columns {missing}. Build the sample file again.")
     indexes = [header.index(name) for name in wanted]
-    picked = [rows[i] for i in (0, 3, 6, 9) if i < len(rows)]
-    return render_table(wanted, [[row[i] for i in indexes] for row in picked], "Preview of four made-up rows", "data-table")
+    return render_table(wanted, [[row[i] for i in indexes] for row in rows[:4]], "Four rows from the free sample", "data-table")
 
 
 def render_pricing(tiers: list[dict[str, str]], root: str) -> str:
@@ -245,15 +333,15 @@ def render_pricing(tiers: list[dict[str, str]], root: str) -> str:
             f'<p class="price">{esc(tier["price"])}</p>'
             f'<p class="price-size">{esc(tier["size"])}</p>'
             f'<p>{esc(tier["detail"])}</p>'
-            f'<a class="button" href="{root}contact.html?intent=sample&amp;volume={esc(tier["volume"])}">Request a Sample</a>'
+            f'<a class="button" href="{root}contact.html?intent=custom&amp;volume={esc(tier["volume"])}">Request a Quote</a>'
             "</li>")
     return f'<ul class="cards cards-3">{"".join(cards)}</ul>'
 
 
 def render_stats(totals: dict[str, Any]) -> str:
     tiles = (
-        (f'{totals["records"]:,}', "facility listings with an NPI link"),
-        (f'{totals["distinct_npis"]:,}', "distinct NPIs across those listings"),
+        (f'{totals["all_listings"]:,}', "facility listings collected"),
+        (f'{totals["records"]:,}', "organised and linked to an NPI"),
         (f'{totals["states_with_records"]}', "states with records, counting DC"),
         (f'{totals["categories_listed"]}', "categories with 1,000 or more records"),
     )
@@ -313,6 +401,16 @@ def render_category_tables(categories: list[tuple[str, int]]) -> str:
                       '<th scope="col" class="num">Records</th><th scope="col"><span class="sr-only">Relative size</span></th></tr></thead>'
                       f"<tbody>{rows}</tbody></table></div>")
     return f'<div class="two-col table-pair">{"".join(tables)}</div>'
+
+
+def render_senior_table(rows: list[tuple[str, int]]) -> str:
+    top = max((count for _name, count in rows), default=1)
+    body = "".join(
+        f'<tr><th scope="row">{esc(name)}</th><td class="num">{count:,}</td><td class="bar-cell">{bar_svg(count / top)}</td></tr>'
+        for name, count in rows)
+    return ('<div class="table-wrap table-narrow"><table class="data-table"><caption class="sr-only">Senior care records per category</caption>'
+            '<thead><tr><th scope="col">Category</th><th scope="col" class="num">Records</th>'
+            f'<th scope="col"><span class="sr-only">Relative size</span></th></tr></thead><tbody>{body}</tbody></table></div>')
 
 
 def render_completeness(rows: list[tuple[str, int, int]]) -> str:
@@ -416,7 +514,11 @@ def main() -> int:
         inputs = load_inputs()
         totals = inputs.totals
         shared = {
-            "sample_table": render_table(inputs.sample_header, inputs.sample_rows, "Made-up sample rows", "data-table nowrap"),
+            "sample_table": render_table(inputs.sample_header, inputs.sample_rows[:SAMPLE_ROWS_SHOWN], "Rows from the free sample", "data-table nowrap"),
+            "sample_rows_shown": str(min(SAMPLE_ROWS_SHOWN, len(inputs.sample_rows))),
+            "sample_zip_size": sample_zip_size(),
+            "field_guide_table": render_field_guide(inputs.sample_header, inputs.sample_rows),
+            "match_levels_table": render_match_levels(inputs.sample_header, inputs.sample_rows),
             "sample_preview": render_preview(inputs.sample_header, inputs.sample_rows),
             "sample_row_count": str(len(inputs.sample_rows)),
             "sample_column_count": str(len(inputs.sample_header)),
@@ -424,6 +526,10 @@ def main() -> int:
             "state_map": render_state_map(inputs.states),
             "category_table": render_category_tables(inputs.categories),
             "completeness_table": render_completeness(inputs.completeness),
+            "senior_table": render_senior_table(inputs.senior),
+            "senior_total": f'{inputs.senior_totals["senior_records"]:,}',
+            "senior_counted_on": esc(inputs.senior_totals["counted_on"]),
+            "all_listings": f'{totals["all_listings"]:,}',
             "total_records": f'{totals["records"]:,}',
             "distinct_npis": f'{totals["distinct_npis"]:,}',
             "categories_listed": str(totals["categories_listed"]),

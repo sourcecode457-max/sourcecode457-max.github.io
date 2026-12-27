@@ -5,25 +5,25 @@
           <h1>Structured US Healthcare Facility Data, Ready for Your Workflow</h1>
           <p class="lead">Facility datasets, data matching, and custom web research for healthcare directories and data teams.</p>
           <div class="actions">
-            <a class="button primary" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+            <a class="button primary" href="{{root}}sample-dataset.html#download">Download Free Sample</a>
             <a class="button" href="{{root}}contact.html?intent=custom">Discuss a Custom Dataset</a>
           </div>
           <ul class="hero-points">
-            <li>{{icon:check}} Delivered as CSV or Excel</li>
-            <li>{{icon:check}} Field definitions and source notes included</li>
-            <li>{{icon:check}} {{total_records}} facility listings, each linked to an NPI</li>
+            <li>{{icon:check}} Delivered as CSV, Excel, or JSON</li>
+            <li>{{icon:check}} Free 100-record sample to download and check</li>
+            <li>{{icon:check}} {{all_listings}} listings collected, {{total_records}} organised and linked to an NPI</li>
           </ul>
         </div>
         <figure class="preview-card" aria-label="Preview of the dataset layout">
           <div class="preview-bar">
             <span class="preview-title">facilities.csv</span>
-            <span class="tag">Illustrative</span>
+            <span class="tag">Free sample</span>
           </div>
           <div class="table-wrap">
             {{sample_preview}}
           </div>
-          <figcaption>Made-up rows that show the layout. They are not real facilities.
-            <a href="{{root}}sample-dataset.html">See the full sample</a>.</figcaption>
+          <figcaption>Four rows from the free 100-record sample.
+            <a href="{{root}}sample-dataset.html#download">Download the full sample</a>.</figcaption>
         </figure>
       </div>
     </section>
@@ -32,7 +32,7 @@
       <div class="shell">
         <h2 class="sr-only">The database in numbers</h2>
         {{stats}}
-        <p class="note note-flush">Counts taken on {{counted_on}}. <a href="{{root}}healthcare-data.html#categories">See counts for every category</a>.</p>
+        <p class="note note-flush">Counts taken on {{counted_on}}. Senior care adds {{senior_total}} listings. <a href="{{root}}healthcare-data.html#categories">See counts for every category</a>.</p>
       </div>
     </section>
 
@@ -127,12 +127,12 @@
         <h2>How the data is prepared</h2>
         <p class="section-lead">The same steps apply to the facility dataset and to custom projects.</p>
         <ol class="steps">
-          <li><span class="step-num">1</span><h3>Collect</h3><p>Gather facility records from public business listings.</p></li>
+          <li><span class="step-num">1</span><h3>Collect</h3><p>Gather facility listings from Google Maps.</p></li>
           <li><span class="step-num">2</span><h3>Clean</h3><p>Normalize names, addresses, phone numbers, and website links.</p></li>
           <li><span class="step-num">3</span><h3>Deduplicate</h3><p>Merge repeated records and count what was removed.</p></li>
           <li><span class="step-num">4</span><h3>Match</h3><p>Link records to NPI and CMS identifiers where a match applies.</p></li>
           <li><span class="step-num">5</span><h3>Review</h3><p>Check a sample by hand and record the date and method.</p></li>
-          <li><span class="step-num">6</span><h3>Deliver</h3><p>Send CSV or Excel with a field dictionary and a counts summary.</p></li>
+          <li><span class="step-num">6</span><h3>Deliver</h3><p>Send CSV, Excel, or JSON with a field dictionary and a counts summary.</p></li>
         </ol>
       </div>
     </section>
@@ -144,17 +144,18 @@
           <a class="card-link" href="{{root}}healthcare-data.html#pricing">Full pricing details</a>
         </div>
         {{pricing_cards}}
+        <p class="note">Prices cover basic data. Website data and insurance data cost extra. A <a href="{{root}}sample-dataset.html#download">free 100-record sample</a> is available before you buy.</p>
       </div>
     </section>
 
     <section class="section section-alt">
       <div class="shell">
         <div class="callout">
-          <h2>What we do not claim</h2>
+          <h2>What the price covers</h2>
           <ul class="plain-list">
-            <li>The data is not guaranteed to be complete. Some fields are missing on some records.</li>
-            <li>The data is a point-in-time record with a last-checked date. It is not real time.</li>
-            <li>Not every record is checked by hand. A sample is reviewed, and the method is shared with you.</li>
+            <li><strong>The free sample shows what we can do.</strong> It holds 100 full records, so you can check the layout and the depth of the data before you buy. <a href="{{root}}sample-dataset.html#download">Download it</a>.</li>
+            <li><strong>Basic data is included in the listed prices.</strong> Basic data is the Google Maps listing with its NPI or CMS match, or the senior living listing data from Google Maps.</li>
+            <li><strong>More than basic data can cost extra.</strong> Website data and insurance data are add-ons and are priced separately. Ask for a quote.</li>
           </ul>
         </div>
       </div>
@@ -164,10 +165,10 @@
       <div class="shell cta-row">
         <div>
           <h2>See the data before you commit</h2>
-          <p>Ask for a sample for your category and geography, or tell us about a custom dataset.</p>
+          <p>Download the free 100-record sample, or tell us about a custom dataset.</p>
         </div>
         <div class="actions">
-          <a class="button primary" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+          <a class="button primary" href="{{root}}sample-dataset.html#download">Download Free Sample</a>
           <a class="button on-dark" href="{{root}}contact.html?intent=custom">Discuss a Custom Dataset</a>
         </div>
       </div>

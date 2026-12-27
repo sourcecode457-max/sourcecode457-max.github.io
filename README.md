@@ -3,7 +3,8 @@
 A static B2B sales site for a US healthcare facility dataset and data-processing services.
 Hosted free on GitHub Pages at https://sourcecode457-max.github.io
 
-The site shows **counts only**. No facility records are in this repository. The sample rows are made up.
+The site shows counts, plus one free sample of 100 records to download. No other facility records are in this
+repository.
 
 ## Features
 
@@ -85,16 +86,21 @@ To host this as a project site instead (for example `username.github.io/data-sit
 
 ## Before launch: placeholders to fill
 
-`python build.py` lists every placeholder that is left. Today there are six:
+`python build.py` lists every placeholder that is left. Today there are three, all in `src/pages/healthcare-data.html`:
 
-| Where | Placeholder |
-|---|---|
-| `site.json` | `contact_email`: the business email. Until it is set, the contact form only shows text to copy. |
-| `src/pages/about.html` | Owner or business name, and location |
-| `src/pages/healthcare-data.html` | Collection period of the listings |
-| `src/pages/healthcare-data.html` | Confirm the "Other fields" list against the delivery file |
-| `src/pages/healthcare-data.html` | Whether each price is one-time, the licence terms, and what refreshes cost |
-| `src/pages/sample-dataset.html` | Source and known limitations of each field |
+| Placeholder |
+|---|
+| Collection period of the listings |
+| Confirm the "Other fields" list against the delivery file |
+| Whether each price is one-time, the licence terms, and what refreshes cost |
+
+## The free sample
+
+`data/sample-100-records.zip` (100 JSON records) and `data/sample-facilities.csv` (the same 100 records, basic
+fields, one flat table) are public downloads. They are a cleaned copy: full website page text, email addresses,
+people's names in the team list, reviewer text and local file paths are removed. `HOW_TO_RUN.txt` has the
+command that makes this copy. `data/sample-field-guide.csv` holds the meaning, source and note of each column;
+the build stops if it does not match the columns of the sample file.
 
 ## Claims to verify before selling
 
@@ -108,6 +114,8 @@ To host this as a project site instead (for example `username.github.io/data-sit
 - **"We collect information that is published openly" and "We do not process patient data".** Confirm both
   statements match how the work is really done.
 - **Pricing.** "Up to 10,000 records, or one category" needs a rule for categories larger than 10,000 records.
-- **Sample page.** The rows are made up. Replace them with real rows only if you are allowed to share them.
+- **Sample page.** The 100 sample records are real and public. Confirm you are allowed to share them.
+- **Senior care count.** 82,463 comes from the zip run's database with the zip viewer's senior filter.
+- **Basic data and add-ons.** Prices cover basic data. Website data and insurance data are priced separately.
 - No customer logos, testimonials, certifications, or accuracy percentages are on the site. Keep it that way
   until they are real.

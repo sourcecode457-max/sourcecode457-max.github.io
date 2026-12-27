@@ -2,7 +2,7 @@
   "site_name": "Healthcare Facility Data",
   "base_url": "https://sourcecode457-max.github.io",
   "base_path": "/",
-  "contact_email": "",
+  "contact_email": "sourcecode457@gmail.com",
   "pricing": [
     {
       "name": "Single Category",
@@ -31,7 +31,7 @@
       "file": "index.html",
       "nav_label": "Home",
       "title": "Structured US Healthcare Facility Data",
-      "description": "Facility datasets, data matching, and custom web research for healthcare directories and data teams. Delivered as CSV or Excel with field definitions.",
+      "description": "Facility datasets, data matching, and custom web research for healthcare directories and data teams. Delivered as CSV, Excel, or JSON with field definitions.",
       "in_nav": true,
       "in_sitemap": true
     },
@@ -54,8 +54,8 @@
     {
       "file": "sample-dataset.html",
       "nav_label": "Sample Dataset",
-      "title": "Sample Dataset and Field Dictionary",
-      "description": "An illustrative sample of the facility dataset layout, with a field dictionary and the limits of the sample.",
+      "title": "Free Sample Dataset: 100 Records",
+      "description": "Download 100 US healthcare facility records for free, with a field guide and the limits of the sample.",
       "in_nav": true,
       "in_sitemap": true
     },

@@ -5,7 +5,7 @@ WHAT THIS IS
   A static sales website. No server code and no database.
   Live address: https://sourcecode457-max.github.io
   GitHub Pages serves it all day, every day. This PC does not need to be on.
-  The site shows counts only. No facility records are in this folder.
+  The site shows counts, plus one free sample of 100 records to download.
 
 NEEDS
   Python 3.11 or newer (standard library only, nothing to install).
@@ -40,6 +40,24 @@ REFRESH THE COUNTS (map, categories, fill rates)
   Option: --min-category 1000   smallest category shown on the site
   Then run python build.py here and publish.
   The build stops with a clear message if the state counts or category counts do not add up.
+
+REFRESH THE SENIOR CARE COUNTS
+  These come from the zip run's MongoDB (read-only), with the same senior filter as the zip viewer.
+  1. Start MongoDB:   D:\projects\cms_mongo\start_mongo.bat
+  2. From the facility-master folder:
+       py -3 site_senior_counts.py --wait 180 --site-data <this folder>\data
+     Add --shutdown only if you started MongoDB yourself just for this.
+  3. python build.py here, then publish.
+
+REPLACE THE FREE SAMPLE (100 records)
+  The public sample is a cleaned copy. Never put the raw records in this folder.
+  From the facility-master folder:
+      py -3 -I make_public_sample.py --in <folder with the .json records> --out-dir <this folder>\data
+  It writes data\sample-100-records.zip and data\sample-facilities.csv and prints what it removed:
+  full website page text, email addresses, people's names in the team list, reviewer text.
+  Check a folder first with:
+      py -3 -I sample_inspect.py --folder <folder with the .json records>
+  Then python build.py here, then publish.
 
 CHANGE KEY SETTINGS
   Site name, contact email, prices, page titles:  site.json

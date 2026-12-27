@@ -1138,3 +1138,19 @@ main:has(> .cta-band:last-child) + .site-footer {
     padding: 10px;
   }
 }
+
+.table-narrow {
+  max-width: 640px;
+}
+
+.price-notes {
+  margin-top: 28px;
+}
+
+.card .badge {
+  align-self: flex-start;
+}
+
+.callout .actions {
+  margin-top: 16px;
+}

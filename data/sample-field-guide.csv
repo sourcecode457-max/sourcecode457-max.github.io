@@ -1,0 +1,19 @@
+field,meaning,source,note
+fac_id,Record number in this dataset. It stays the same in every delivery so you can join files.,Assigned by us,Text. Letters FAC and seven digits.
+facility_name,Name of the facility as shown on its Google Maps listing.,Google Maps,The public-facing name. It can differ from the legal name on the NPI record.
+google_category,Main category on the Google Maps listing.,Google Maps,This is the label used for the category counts on this site.
+address,Street line of the listing. It keeps the suite or unit number.,Google Maps,"City, state and ZIP are taken from the matched NPI or CMS record in the JSON record."
+phone,Main phone number on the listing.,Google Maps,Blank when the listing shows no phone.
+website,Website link on the listing.,Google Maps,Blank when the listing shows no website. Tracking parts of the link are kept as listed.
+rating,Star rating from 1.0 to 5.0 at the time of collection.,Google Maps,Blank when the listing has no reviews.
+reviews,Number of reviews at the time of collection.,Google Maps,Blank when the listing has no reviews.
+latitude,Latitude of the map pin in decimal degrees.,Google Maps,
+longitude,Longitude of the map pin in decimal degrees.,Google Maps,
+npi,National Provider Identifier of the matched organisation. Ten digits.,NPPES registry,Kept as text. Use npi_match_level to decide how far to trust the link.
+npi_name,Organisation name on the matched NPI record.,NPPES registry,Usually the legal name. Compare it with facility_name.
+npi_match_level,Which details agreed between the listing and the NPI record.,Our matching,See the match levels below.
+ccn,CMS Certification Number of the matched Medicare-certified facility. Six characters.,CMS provider files,Kept as text so leading zeros and letters stay. Blank when no CMS match exists.
+cms_type,Facility type in the CMS files.,CMS provider files,"For example Hospital, Nursing home (SNF/NF), Home health agency."
+cms_name,Facility name in the CMS files.,CMS provider files,
+cms_match_level,Which details agreed between the listing and the CMS record.,Our matching,See the match levels below.
+website_pages_read,Number of pages read from the facility's website for the website data add-on.,Facility website,Website data is an add-on and is priced separately.
