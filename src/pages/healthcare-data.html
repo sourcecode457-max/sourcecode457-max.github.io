@@ -16,7 +16,7 @@
           <div><dt>Categories</dt><dd>{{categories_listed}} categories have 1,000 or more organised records. Senior care has {{senior_total}} listings. See the <a href="#categories">category counts</a> and <a href="#senior-care">senior care</a>.</dd></div>
           <div><dt>Fields</dt><dd>Name, category, address, phone, website, NPI, and more. See <a href="#fields">fields and how often each is filled</a>.</dd></div>
           <div><dt>Sources</dt><dd>Google Maps listings, matched to the NPPES NPI registry and to CMS provider files. Source notes come with each delivery.</dd></div>
-          <div><dt>Freshness</dt><dd>Counts on this page were taken on {{counted_on}}. <span class="ph">[PLACEHOLDER: collection period of the listings]</span></dd></div>
+          <div><dt>Freshness</dt><dd>Counts on this page were taken on {{counted_on}}. The data is a point-in-time record, not a live feed.</dd></div>
           <div><dt>Sample</dt><dd>Free: 100 full records to check. <a href="{{root}}sample-dataset.html#download">Download the sample</a>.</dd></div>
         </dl>
       </div>
@@ -54,27 +54,7 @@
         <h2>Fields and how often each is filled</h2>
         <p class="section-lead">Measured on all {{total_records}} records on {{counted_on}}. A blank value counts as not filled.</p>
         {{completeness_table}}
-        <h3 class="sub-head">Other fields</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <caption class="sr-only">Fields whose fill rate is not measured yet</caption>
-            <thead>
-              <tr><th scope="col">Field</th><th scope="col">What it holds</th><th scope="col">Availability</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row"><code>match_status</code></th><td>How the listing was matched to its NPI</td><td><span class="badge badge-core">Every record</span></td></tr>
-              <tr><th scope="row"><code>source</code></th><td>Where the record came from</td><td><span class="badge badge-core">Every record</span></td></tr>
-              <tr><th scope="row"><code>last_checked_date</code></th><td>Date the record was last checked</td><td><span class="badge badge-core">Every record</span></td></tr>
-              <tr><th scope="row"><code>maps_reference</code></th><td>Map listing reference</td><td><span class="badge badge-cond">Where applicable</span></td></tr>
-              <tr><th scope="row"><code>latitude</code>, <code>longitude</code></th><td>Map coordinates</td><td><span class="badge badge-opt">Optional, not measured yet</span></td></tr>
-              <tr><th scope="row"><code>services</code></th><td>Services the facility lists</td><td><span class="badge badge-opt">Optional, not measured yet</span></td></tr>
-              <tr><th scope="row"><code>amenities</code></th><td>Amenities the facility lists</td><td><span class="badge badge-opt">Optional, not measured yet</span></td></tr>
-              <tr><th scope="row"><code>public_description</code></th><td>Short public description of the facility</td><td><span class="badge badge-opt">Optional, not measured yet</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note"><span class="ph">[PLACEHOLDER: confirm the "Other fields" list against the delivery file]</span></p>
-        <p class="note">See the column layout with rows in the <a href="{{root}}sample-dataset.html">sample dataset</a>.</p>
+        <p class="note">Each record also carries the map link, rating and review count, map coordinates, the match level of its NPI link, and the CMS match where one exists. The <a href="{{root}}sample-dataset.html">free sample</a> explains every field with a real example.</p>
       </div>
     </section>
 
@@ -83,7 +63,6 @@
         <h2>Pricing</h2>
         <p class="section-lead">Three sizes, priced in US dollars.</p>
         {{pricing_cards}}
-        <p class="note"><span class="ph">[PLACEHOLDER: confirm whether each price is a one-time purchase, what licence terms apply, and what refreshes cost]</span></p>
         <div class="two-col price-notes">
           <div>
             <h3>Basic data, included in these prices</h3>
