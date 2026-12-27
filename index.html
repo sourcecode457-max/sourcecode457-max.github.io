@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structured US Healthcare Facility Data | Healthcare Facility Data</title>
+  <meta name="description" content="Facility datasets, data matching, and custom web research for healthcare directories and data teams. Delivered as CSV or Excel with field definitions.">
+  <link rel="canonical" href="https://sourcecode457-max.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Healthcare Facility Data">
+  <meta property="og:title" content="Structured US Healthcare Facility Data | Healthcare Facility Data">
+  <meta property="og:description" content="Facility datasets, data matching, and custom web research for healthcare directories and data teams. Delivered as CSV or Excel with field definitions.">
+  <meta property="og:url" content="https://sourcecode457-max.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#0b1f3a"/>
+          <path d="M8 11h16M8 16h16M8 21h16M14 8v16" stroke="#5eead4" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>Healthcare Facility Data</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a class="button primary small" href="contact.html?intent=sample">Request a Sample</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <p class="eyebrow">US healthcare facility data</p>
+          <h1>Structured US Healthcare Facility Data, Ready for Your Workflow</h1>
+          <p class="lead">Facility datasets, data matching, and custom web research for healthcare directories and data teams.</p>
+          <div class="actions">
+            <a class="button primary" href="contact.html?intent=sample">Request a Sample</a>
+            <a class="button" href="contact.html?intent=custom">Discuss a Custom Dataset</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Delivered as CSV or Excel</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Field definitions and source notes included</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> 599,919 facility listings, each linked to an NPI</li>
+          </ul>
+        </div>
+        <figure class="preview-card" aria-label="Preview of the dataset layout">
+          <div class="preview-bar">
+            <span class="preview-title">facilities.csv</span>
+            <span class="tag">Illustrative</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table"><caption class="sr-only">Preview of four made-up rows</caption><thead><tr><th scope="col">facility_name</th><th scope="col">facility_type</th><th scope="col">state</th><th scope="col">match_status</th></tr></thead><tbody><tr><th scope="row">Example Home Health Agency 01</th><td>Home Health</td><td>IL</td><td>matched</td></tr><tr><th scope="row">Example Skilled Nursing Center 01</th><td>Skilled Nursing</td><td>OH</td><td>matched</td></tr><tr><th scope="row">Example Assisted Living Community 01</th><td>Assisted Living</td><td>FL</td><td>not applicable</td></tr><tr><th scope="row">Example Nursing Home 01</th><td>Nursing Homes</td><td>NY</td><td>matched</td></tr></tbody></table>
+          </div>
+          <figcaption>Made-up rows that show the layout. They are not real facilities.
+            <a href="sample-dataset.html">See the full sample</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="shell">
+        <h2 class="sr-only">The database in numbers</h2>
+        <ul class="stats"><li class="stat"><span class="stat-value">599,919</span><span class="stat-label">facility listings with an NPI link</span></li><li class="stat"><span class="stat-value">390,312</span><span class="stat-label">distinct NPIs across those listings</span></li><li class="stat"><span class="stat-value">51</span><span class="stat-label">states with records, counting DC</span></li><li class="stat"><span class="stat-value">73</span><span class="stat-label">categories with 1,000 or more records</span></li></ul>
+        <p class="note note-flush">Counts taken on 2026-12-27. <a href="healthcare-data.html#categories">See counts for every category</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <div class="section-head">
+          <h2>Coverage by state</h2>
+          <a class="card-link" href="healthcare-data.html#coverage">Coverage details</a>
+        </div>
+        <p class="section-lead">Number of facility listings with an NPI link in each state. Darker tiles have more records. The map shows counts only.</p>
+        <figure class="map-figure"><svg class="state-map" viewBox="0 0 906 506" role="img" aria-label="Tile map of the United States. Each tile is one state with its record count. Darker tiles have more records."><g><title>Alaska: 1,123 records</title><rect x="0" y="0" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="35" y="25" text-anchor="middle" fill="#0b1f3a">AK</text><text class="map-count" x="35" y="44" text-anchor="middle" fill="#0b1f3a">1,123</text></g><g><title>Alabama: 9,960 records</title><rect x="532" y="384" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="567" y="409" text-anchor="middle" fill="#0b1f3a">AL</text><text class="map-count" x="567" y="428" text-anchor="middle" fill="#0b1f3a">9,960</text></g><g><title>Arkansas: 7,197 records</title><rect x="380" y="320" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="415" y="345" text-anchor="middle" fill="#0b1f3a">AR</text><text class="map-count" x="415" y="364" text-anchor="middle" fill="#0b1f3a">7,197</text></g><g><title>Arizona: 12,923 records</title><rect x="152" y="320" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="187" y="345" text-anchor="middle" fill="#ffffff">AZ</text><text class="map-count" x="187" y="364" text-anchor="middle" fill="#ffffff">12,923</text></g><g><title>California: 39,033 records</title><rect x="76" y="256" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="111" y="281" text-anchor="middle" fill="#ffffff">CA</text><text class="map-count" x="111" y="300" text-anchor="middle" fill="#ffffff">39,033</text></g><g><title>Colorado: 13,307 records</title><rect x="228" y="256" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="263" y="281" text-anchor="middle" fill="#ffffff">CO</text><text class="map-count" x="263" y="300" text-anchor="middle" fill="#ffffff">13,307</text></g><g><title>Connecticut: 10,949 records</title><rect x="760" y="192" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="795" y="217" text-anchor="middle" fill="#0b1f3a">CT</text><text class="map-count" x="795" y="236" text-anchor="middle" fill="#0b1f3a">10,949</text></g><g><title>District of Columbia: 1,694 records</title><rect x="684" y="320" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="719" y="345" text-anchor="middle" fill="#0b1f3a">DC</text><text class="map-count" x="719" y="364" text-anchor="middle" fill="#0b1f3a">1,694</text></g><g><title>Delaware: 2,604 records</title><rect x="760" y="256" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="795" y="281" text-anchor="middle" fill="#0b1f3a">DE</text><text class="map-count" x="795" y="300" text-anchor="middle" fill="#0b1f3a">2,604</text></g><g><title>Florida: 33,619 records</title><rect x="684" y="448" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="719" y="473" text-anchor="middle" fill="#ffffff">FL</text><text class="map-count" x="719" y="492" text-anchor="middle" fill="#ffffff">33,619</text></g><g><title>Georgia: 18,114 records</title><rect x="608" y="384" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="643" y="409" text-anchor="middle" fill="#ffffff">GA</text><text class="map-count" x="643" y="428" text-anchor="middle" fill="#ffffff">18,114</text></g><g><title>Hawaii: 2,862 records</title><rect x="0" y="448" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="35" y="473" text-anchor="middle" fill="#0b1f3a">HI</text><text class="map-count" x="35" y="492" text-anchor="middle" fill="#0b1f3a">2,862</text></g><g><title>Iowa: 8,562 records</title><rect x="380" y="192" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="415" y="217" text-anchor="middle" fill="#0b1f3a">IA</text><text class="map-count" x="415" y="236" text-anchor="middle" fill="#0b1f3a">8,562</text></g><g><title>Idaho: 4,002 records</title><rect x="152" y="128" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="187" y="153" text-anchor="middle" fill="#0b1f3a">ID</text><text class="map-count" x="187" y="172" text-anchor="middle" fill="#0b1f3a">4,002</text></g><g><title>Illinois: 22,772 records</title><rect x="456" y="128" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="491" y="153" text-anchor="middle" fill="#ffffff">IL</text><text class="map-count" x="491" y="172" text-anchor="middle" fill="#ffffff">22,772</text></g><g><title>Indiana: 14,308 records</title><rect x="456" y="192" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="491" y="217" text-anchor="middle" fill="#ffffff">IN</text><text class="map-count" x="491" y="236" text-anchor="middle" fill="#ffffff">14,308</text></g><g><title>Kansas: 7,791 records</title><rect x="304" y="320" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="339" y="345" text-anchor="middle" fill="#0b1f3a">KS</text><text class="map-count" x="339" y="364" text-anchor="middle" fill="#0b1f3a">7,791</text></g><g><title>Kentucky: 9,809 records</title><rect x="456" y="256" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="491" y="281" text-anchor="middle" fill="#0b1f3a">KY</text><text class="map-count" x="491" y="300" text-anchor="middle" fill="#0b1f3a">9,809</text></g><g><title>Louisiana: 10,457 records</title><rect x="380" y="384" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="415" y="409" text-anchor="middle" fill="#0b1f3a">LA</text><text class="map-count" x="415" y="428" text-anchor="middle" fill="#0b1f3a">10,457</text></g><g><title>Massachusetts: 16,639 records</title><rect x="760" y="128" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="795" y="153" text-anchor="middle" fill="#ffffff">MA</text><text class="map-count" x="795" y="172" text-anchor="middle" fill="#ffffff">16,639</text></g><g><title>Maryland: 16,555 records</title><rect x="684" y="256" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="719" y="281" text-anchor="middle" fill="#ffffff">MD</text><text class="map-count" x="719" y="300" text-anchor="middle" fill="#ffffff">16,555</text></g><g><title>Maine: 4,443 records</title><rect x="836" y="0" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="871" y="25" text-anchor="middle" fill="#0b1f3a">ME</text><text class="map-count" x="871" y="44" text-anchor="middle" fill="#0b1f3a">4,443</text></g><g><title>Michigan: 21,784 records</title><rect x="532" y="128" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="567" y="153" text-anchor="middle" fill="#ffffff">MI</text><text class="map-count" x="567" y="172" text-anchor="middle" fill="#ffffff">21,784</text></g><g><title>Minnesota: 14,599 records</title><rect x="380" y="128" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="415" y="153" text-anchor="middle" fill="#ffffff">MN</text><text class="map-count" x="415" y="172" text-anchor="middle" fill="#ffffff">14,599</text></g><g><title>Missouri: 12,607 records</title><rect x="380" y="256" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="415" y="281" text-anchor="middle" fill="#0b1f3a">MO</text><text class="map-count" x="415" y="300" text-anchor="middle" fill="#0b1f3a">12,607</text></g><g><title>Mississippi: 6,710 records</title><rect x="456" y="384" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="491" y="409" text-anchor="middle" fill="#0b1f3a">MS</text><text class="map-count" x="491" y="428" text-anchor="middle" fill="#0b1f3a">6,710</text></g><g><title>Montana: 2,560 records</title><rect x="228" y="128" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="263" y="153" text-anchor="middle" fill="#0b1f3a">MT</text><text class="map-count" x="263" y="172" text-anchor="middle" fill="#0b1f3a">2,560</text></g><g><title>North Carolina: 20,939 records</title><rect x="532" y="320" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="567" y="345" text-anchor="middle" fill="#ffffff">NC</text><text class="map-count" x="567" y="364" text-anchor="middle" fill="#ffffff">20,939</text></g><g><title>North Dakota: 2,202 records</title><rect x="304" y="128" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="339" y="153" text-anchor="middle" fill="#0b1f3a">ND</text><text class="map-count" x="339" y="172" text-anchor="middle" fill="#0b1f3a">2,202</text></g><g><title>Nebraska: 6,293 records</title><rect x="304" y="256" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="339" y="281" text-anchor="middle" fill="#0b1f3a">NE</text><text class="map-count" x="339" y="300" text-anchor="middle" fill="#0b1f3a">6,293</text></g><g><title>New Hampshire: 4,503 records</title><rect x="836" y="64" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="871" y="89" text-anchor="middle" fill="#0b1f3a">NH</text><text class="map-count" x="871" y="108" text-anchor="middle" fill="#0b1f3a">4,503</text></g><g><title>New Jersey: 17,639 records</title><rect x="684" y="192" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="719" y="217" text-anchor="middle" fill="#ffffff">NJ</text><text class="map-count" x="719" y="236" text-anchor="middle" fill="#ffffff">17,639</text></g><g><title>New Mexico: 3,216 records</title><rect x="228" y="320" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="263" y="345" text-anchor="middle" fill="#0b1f3a">NM</text><text class="map-count" x="263" y="364" text-anchor="middle" fill="#0b1f3a">3,216</text></g><g><title>Nevada: 5,231 records</title><rect x="152" y="192" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="187" y="217" text-anchor="middle" fill="#0b1f3a">NV</text><text class="map-count" x="187" y="236" text-anchor="middle" fill="#0b1f3a">5,231</text></g><g><title>New York: 25,042 records</title><rect x="684" y="128" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="719" y="153" text-anchor="middle" fill="#ffffff">NY</text><text class="map-count" x="719" y="172" text-anchor="middle" fill="#ffffff">25,042</text></g><g><title>Ohio: 22,175 records</title><rect x="532" y="192" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="567" y="217" text-anchor="middle" fill="#ffffff">OH</text><text class="map-count" x="567" y="236" text-anchor="middle" fill="#ffffff">22,175</text></g><g><title>Oklahoma: 9,386 records</title><rect x="304" y="384" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="339" y="409" text-anchor="middle" fill="#0b1f3a">OK</text><text class="map-count" x="339" y="428" text-anchor="middle" fill="#0b1f3a">9,386</text></g><g><title>Oregon: 9,543 records</title><rect x="76" y="192" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="111" y="217" text-anchor="middle" fill="#0b1f3a">OR</text><text class="map-count" x="111" y="236" text-anchor="middle" fill="#0b1f3a">9,543</text></g><g><title>Pennsylvania: 25,173 records</title><rect x="608" y="192" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="643" y="217" text-anchor="middle" fill="#ffffff">PA</text><text class="map-count" x="643" y="236" text-anchor="middle" fill="#ffffff">25,173</text></g><g><title>Rhode Island: 3,531 records</title><rect x="836" y="192" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="871" y="217" text-anchor="middle" fill="#0b1f3a">RI</text><text class="map-count" x="871" y="236" text-anchor="middle" fill="#0b1f3a">3,531</text></g><g><title>South Carolina: 11,433 records</title><rect x="608" y="320" width="70" height="58" rx="6" fill="#6cc0b6"/><text class="map-code" x="643" y="345" text-anchor="middle" fill="#0b1f3a">SC</text><text class="map-count" x="643" y="364" text-anchor="middle" fill="#0b1f3a">11,433</text></g><g><title>South Dakota: 2,705 records</title><rect x="304" y="192" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="339" y="217" text-anchor="middle" fill="#0b1f3a">SD</text><text class="map-count" x="339" y="236" text-anchor="middle" fill="#0b1f3a">2,705</text></g><g><title>Tennessee: 13,879 records</title><rect x="456" y="320" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="491" y="345" text-anchor="middle" fill="#ffffff">TN</text><text class="map-count" x="491" y="364" text-anchor="middle" fill="#ffffff">13,879</text></g><g><title>Texas: 30,405 records</title><rect x="304" y="448" width="70" height="58" rx="6" fill="#0b4f4a"/><text class="map-code" x="339" y="473" text-anchor="middle" fill="#ffffff">TX</text><text class="map-count" x="339" y="492" text-anchor="middle" fill="#ffffff">30,405</text></g><g><title>Utah: 5,800 records</title><rect x="152" y="256" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="187" y="281" text-anchor="middle" fill="#0b1f3a">UT</text><text class="map-count" x="187" y="300" text-anchor="middle" fill="#0b1f3a">5,800</text></g><g><title>Virginia: 17,051 records</title><rect x="608" y="256" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="643" y="281" text-anchor="middle" fill="#ffffff">VA</text><text class="map-count" x="643" y="300" text-anchor="middle" fill="#ffffff">17,051</text></g><g><title>Vermont: 2,214 records</title><rect x="760" y="64" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="795" y="89" text-anchor="middle" fill="#0b1f3a">VT</text><text class="map-count" x="795" y="108" text-anchor="middle" fill="#0b1f3a">2,214</text></g><g><title>Washington: 14,382 records</title><rect x="76" y="128" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="111" y="153" text-anchor="middle" fill="#ffffff">WA</text><text class="map-count" x="111" y="172" text-anchor="middle" fill="#ffffff">14,382</text></g><g><title>Wisconsin: 14,269 records</title><rect x="456" y="64" width="70" height="58" rx="6" fill="#177a71"/><text class="map-code" x="491" y="89" text-anchor="middle" fill="#ffffff">WI</text><text class="map-count" x="491" y="108" text-anchor="middle" fill="#ffffff">14,269</text></g><g><title>West Virginia: 5,044 records</title><rect x="532" y="256" width="70" height="58" rx="6" fill="#a8dcd5"/><text class="map-code" x="567" y="281" text-anchor="middle" fill="#0b1f3a">WV</text><text class="map-count" x="567" y="300" text-anchor="middle" fill="#0b1f3a">5,044</text></g><g><title>Wyoming: 881 records</title><rect x="228" y="192" width="70" height="58" rx="6" fill="#d9f0ed"/><text class="map-code" x="263" y="217" text-anchor="middle" fill="#0b1f3a">WY</text><text class="map-count" x="263" y="236" text-anchor="middle" fill="#0b1f3a">881</text></g></svg><figcaption><ul class="map-legend" aria-label="Records per state"><li><svg class="swatch" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#d9f0ed"/></svg>881 to 3,530</li><li><svg class="swatch" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#a8dcd5"/></svg>3,531 to 7,790</li><li><svg class="swatch" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#6cc0b6"/></svg>7,791 to 12,922</li><li><svg class="swatch" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#177a71"/></svg>12,923 to 17,638</li><li><svg class="swatch" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#0b4f4a"/></svg>17,639 to 39,033</li></ul></figcaption></figure><details class="map-details"><summary>Show the counts as a table</summary><div class="table-wrap"><table class="data-table"><caption class="sr-only">Records per state</caption><thead><tr><th scope="col">State</th><th scope="col" class="num">Records</th></tr></thead><tbody><tr><th scope="row">California</th><td class="num">39,033</td></tr><tr><th scope="row">Florida</th><td class="num">33,619</td></tr><tr><th scope="row">Texas</th><td class="num">30,405</td></tr><tr><th scope="row">Pennsylvania</th><td class="num">25,173</td></tr><tr><th scope="row">New York</th><td class="num">25,042</td></tr><tr><th scope="row">Illinois</th><td class="num">22,772</td></tr><tr><th scope="row">Ohio</th><td class="num">22,175</td></tr><tr><th scope="row">Michigan</th><td class="num">21,784</td></tr><tr><th scope="row">North Carolina</th><td class="num">20,939</td></tr><tr><th scope="row">Georgia</th><td class="num">18,114</td></tr><tr><th scope="row">New Jersey</th><td class="num">17,639</td></tr><tr><th scope="row">Virginia</th><td class="num">17,051</td></tr><tr><th scope="row">Massachusetts</th><td class="num">16,639</td></tr><tr><th scope="row">Maryland</th><td class="num">16,555</td></tr><tr><th scope="row">Minnesota</th><td class="num">14,599</td></tr><tr><th scope="row">Washington</th><td class="num">14,382</td></tr><tr><th scope="row">Indiana</th><td class="num">14,308</td></tr><tr><th scope="row">Wisconsin</th><td class="num">14,269</td></tr><tr><th scope="row">Tennessee</th><td class="num">13,879</td></tr><tr><th scope="row">Colorado</th><td class="num">13,307</td></tr><tr><th scope="row">Arizona</th><td class="num">12,923</td></tr><tr><th scope="row">Missouri</th><td class="num">12,607</td></tr><tr><th scope="row">South Carolina</th><td class="num">11,433</td></tr><tr><th scope="row">Connecticut</th><td class="num">10,949</td></tr><tr><th scope="row">Louisiana</th><td class="num">10,457</td></tr><tr><th scope="row">Alabama</th><td class="num">9,960</td></tr><tr><th scope="row">Kentucky</th><td class="num">9,809</td></tr><tr><th scope="row">Oregon</th><td class="num">9,543</td></tr><tr><th scope="row">Oklahoma</th><td class="num">9,386</td></tr><tr><th scope="row">Iowa</th><td class="num">8,562</td></tr><tr><th scope="row">Kansas</th><td class="num">7,791</td></tr><tr><th scope="row">Arkansas</th><td class="num">7,197</td></tr><tr><th scope="row">Mississippi</th><td class="num">6,710</td></tr><tr><th scope="row">Nebraska</th><td class="num">6,293</td></tr><tr><th scope="row">Utah</th><td class="num">5,800</td></tr><tr><th scope="row">Nevada</th><td class="num">5,231</td></tr><tr><th scope="row">West Virginia</th><td class="num">5,044</td></tr><tr><th scope="row">New Hampshire</th><td class="num">4,503</td></tr><tr><th scope="row">Maine</th><td class="num">4,443</td></tr><tr><th scope="row">Idaho</th><td class="num">4,002</td></tr><tr><th scope="row">Rhode Island</th><td class="num">3,531</td></tr><tr><th scope="row">New Mexico</th><td class="num">3,216</td></tr><tr><th scope="row">Hawaii</th><td class="num">2,862</td></tr><tr><th scope="row">South Dakota</th><td class="num">2,705</td></tr><tr><th scope="row">Delaware</th><td class="num">2,604</td></tr><tr><th scope="row">Montana</th><td class="num">2,560</td></tr><tr><th scope="row">Vermont</th><td class="num">2,214</td></tr><tr><th scope="row">North Dakota</th><td class="num">2,202</td></tr><tr><th scope="row">District of Columbia</th><td class="num">1,694</td></tr><tr><th scope="row">Alaska</th><td class="num">1,123</td></tr><tr><th scope="row">Wyoming</th><td class="num">881</td></tr></tbody></table></div></details>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Who this helps</h2>
+        <p class="section-lead">Teams that need facility records in a consistent shape, without building the collection and cleaning work in house.</p>
+        <ul class="cards cards-4">
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6l2 2h8v12H4z"/><path d="M8 12h8M8 15h5"/></svg></span>
+            <h3>Healthcare directories</h3>
+            <p>Fill and maintain facility listings with consistent names, addresses, and contact fields.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l7 4V6l-7 4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></span>
+            <h3>Marketing agencies</h3>
+            <p>Build facility lists by category and geography for healthcare clients.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-3"/></svg></span>
+            <h3>Research teams</h3>
+            <p>Start analysis from structured records with documented fields and sources.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
+            <h3>Data businesses</h3>
+            <p>Add a healthcare facility layer, or hand off matching and cleanup work.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>What you can get</h2>
+        <ul class="cards cards-3">
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></span>
+            <h3>US Healthcare Facility Dataset</h3>
+            <p>A structured dataset you can filter by facility category, supplied with field definitions, source notes, and a last-checked date.</p>
+            <a class="card-link" href="healthcare-data.html">See categories and fields</a>
+          </li>
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h5a2 2 0 0 1 2 2v7"/></svg></span>
+            <h3>Custom data processing</h3>
+            <p>Website extraction, cleaning, deduplication, normalization, and NPI or CMS matching where applicable.</p>
+            <a class="card-link" href="data-processing.html">See processing services</a>
+          </li>
+          <li class="card">
+            <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></svg></span>
+            <h3>Enrichment and refreshes</h3>
+            <p>Optional extra fields and periodic refresh work, based on your requirements.</p>
+            <a class="card-link" href="contact.html?intent=custom">Discuss your requirements</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Why teams use structured facility data</h2>
+        <ul class="cards cards-3">
+          <li class="benefit">
+            <h3>Consistent records</h3>
+            <p>Every row follows one column layout, so the file loads into your database or spreadsheet without reshaping.</p>
+          </li>
+          <li class="benefit">
+            <h3>Less manual research</h3>
+            <p>Collection, cleanup, and deduplication are done before delivery, so your team spends its time using the data.</p>
+          </li>
+          <li class="benefit">
+            <h3>Clear about what the data is</h3>
+            <p>A field dictionary, source notes, and known limitations come with each delivery, so you know what you are working with.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>How the data is prepared</h2>
+        <p class="section-lead">The same steps apply to the facility dataset and to custom projects.</p>
+        <ol class="steps">
+          <li><span class="step-num">1</span><h3>Collect</h3><p>Gather facility records from public business listings.</p></li>
+          <li><span class="step-num">2</span><h3>Clean</h3><p>Normalize names, addresses, phone numbers, and website links.</p></li>
+          <li><span class="step-num">3</span><h3>Deduplicate</h3><p>Merge repeated records and count what was removed.</p></li>
+          <li><span class="step-num">4</span><h3>Match</h3><p>Link records to NPI and CMS identifiers where a match applies.</p></li>
+          <li><span class="step-num">5</span><h3>Review</h3><p>Check a sample by hand and record the date and method.</p></li>
+          <li><span class="step-num">6</span><h3>Deliver</h3><p>Send CSV or Excel with a field dictionary and a counts summary.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="section-head">
+          <h2>Pricing</h2>
+          <a class="card-link" href="healthcare-data.html#pricing">Full pricing details</a>
+        </div>
+        <ul class="cards cards-3"><li class="card price-card"><h3>Single Category</h3><p class="price">$199</p><p class="price-size">Up to 10,000 records, or one category</p><p>One facility category for the geography you choose.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-10k">Request a Sample</a></li><li class="card price-card"><h3>Multi-Category</h3><p class="price">$999</p><p class="price-size">Up to 100,000 records</p><p>Several facility categories in one delivery.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-100k">Request a Sample</a></li><li class="card price-card"><h3>Full Database</h3><p class="price">$2,999</p><p class="price-size">500,000+ records</p><p>Every category in the NPI-linked database.</p><a class="button" href="contact.html?intent=sample&amp;volume=up-to-500k">Request a Sample</a></li></ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <div class="callout">
+          <h2>What we do not claim</h2>
+          <ul class="plain-list">
+            <li>The data is not guaranteed to be complete. Some fields are missing on some records.</li>
+            <li>The data is a point-in-time record with a last-checked date. It is not real time.</li>
+            <li>Not every record is checked by hand. A sample is reviewed, and the method is shared with you.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-row">
+        <div>
+          <h2>See the data before you commit</h2>
+          <p>Ask for a sample for your category and geography, or tell us about a custom dataset.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="contact.html?intent=sample">Request a Sample</a>
+          <a class="button on-dark" href="contact.html?intent=custom">Discuss a Custom Dataset</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand">Healthcare Facility Data</p>
+        <p>US healthcare facility datasets and custom data processing, delivered as CSV or Excel.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <p>Datasets describe facilities, not people. They are a point-in-time record and are not guaranteed to be complete.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

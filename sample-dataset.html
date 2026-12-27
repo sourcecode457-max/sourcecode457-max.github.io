@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Dataset and Field Dictionary | Healthcare Facility Data</title>
+  <meta name="description" content="An illustrative sample of the facility dataset layout, with a field dictionary and the limits of the sample.">
+  <link rel="canonical" href="https://sourcecode457-max.github.io/sample-dataset.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Healthcare Facility Data">
+  <meta property="og:title" content="Sample Dataset and Field Dictionary | Healthcare Facility Data">
+  <meta property="og:description" content="An illustrative sample of the facility dataset layout, with a field dictionary and the limits of the sample.">
+  <meta property="og:url" content="https://sourcecode457-max.github.io/sample-dataset.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#0b1f3a"/>
+          <path d="M8 11h16M8 16h16M8 21h16M14 8v16" stroke="#5eead4" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>Healthcare Facility Data</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html" aria-current="page">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a class="button primary small" href="contact.html?intent=sample">Request a Sample</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="shell">
+        <p class="eyebrow">Sample</p>
+        <h1>Sample Dataset</h1>
+        <p class="lead">See the column layout and the kind of values each field holds before you request a sample for your own category.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="notice" role="note">
+          <strong>Illustrative sample.</strong>
+          These 12 rows are made up to show the layout. They are not real facilities. Names, addresses, phone numbers, websites, and identifiers are placeholders.
+        </div>
+        <div class="section-head">
+          <h2>Sample rows</h2>
+          <a class="button small" href="data/sample-facilities.csv" download>Download sample CSV</a>
+        </div>
+        <p class="muted">12 rows, 16 columns. Scroll sideways to see every column.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Sample rows">
+          <table class="data-table nowrap"><caption class="sr-only">Made-up sample rows</caption><thead><tr><th scope="col">facility_name</th><th scope="col">facility_type</th><th scope="col">street_address</th><th scope="col">city</th><th scope="col">state</th><th scope="col">zip</th><th scope="col">phone</th><th scope="col">website</th><th scope="col">npi</th><th scope="col">cms_certification_number</th><th scope="col">latitude</th><th scope="col">longitude</th><th scope="col">services</th><th scope="col">source</th><th scope="col">match_status</th><th scope="col">last_checked_date</th></tr></thead><tbody><tr><th scope="row">Example Home Health Agency 01</th><td>Home Health</td><td>100 Example St</td><td>Springfield</td><td>IL</td><td>62701</td><td>217-555-0101</td><td>https://example.com</td><td>10XXXXXXXX</td><td>XXXXXX</td><td>39.80</td><td>-89.64</td><td>Skilled nursing; Physical therapy</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Home Health Agency 02</th><td>Home Health</td><td>200 Sample Ave</td><td>Boston</td><td>MA</td><td>02108</td><td>617-555-0102</td><td>https://example.org</td><td>10XXXXXXXX</td><td>XXXXXX</td><td>42.36</td><td>-71.06</td><td>Skilled nursing; Home health aide</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Home Health Agency 03</th><td>Home Health</td><td>300 Demo Blvd</td><td>Austin</td><td>TX</td><td>78701</td><td>512-555-0103</td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td>30.27</td><td>-97.74</td><td>Occupational therapy</td><td>Illustrative</td><td>unmatched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Skilled Nursing Center 01</th><td>Skilled Nursing</td><td>400 Example Rd</td><td>Columbus</td><td>OH</td><td>43215</td><td>614-555-0104</td><td>https://example.net</td><td>10XXXXXXXX</td><td>XXXXXX</td><td>39.96</td><td>-83.00</td><td>Short-term rehabilitation; Long-term care</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Skilled Nursing Center 02</th><td>Skilled Nursing</td><td>500 Sample Ln</td><td>Phoenix</td><td>AZ</td><td>85004</td><td>602-555-0105</td><td>https://example.com</td><td>10XXXXXXXX</td><td>XXXXXX</td><td>33.45</td><td>-112.07</td><td>Short-term rehabilitation</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Skilled Nursing Center 03</th><td>Skilled Nursing</td><td>600 Demo Way</td><td>Denver</td><td>CO</td><td>80202</td><td>303-555-0106</td><td><span class="empty">(blank)</span></td><td>10XXXXXXXX</td><td>XXXXXX</td><td>39.75</td><td>-104.99</td><td>Long-term care</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Assisted Living Community 01</th><td>Assisted Living</td><td>700 Example Ct</td><td>Tampa</td><td>FL</td><td>33602</td><td>813-555-0107</td><td>https://example.org</td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td>27.95</td><td>-82.46</td><td>Assisted living; Memory care</td><td>Illustrative</td><td>not applicable</td><td>2026-11-30</td></tr><tr><th scope="row">Example Assisted Living Community 02</th><td>Assisted Living</td><td>800 Sample Dr</td><td>Portland</td><td>OR</td><td>97204</td><td>503-555-0108</td><td>https://example.net</td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td>45.52</td><td>-122.68</td><td>Assisted living</td><td>Illustrative</td><td>not applicable</td><td>2026-11-30</td></tr><tr><th scope="row">Example Assisted Living Community 03</th><td>Assisted Living</td><td>900 Demo Pl</td><td>Raleigh</td><td>NC</td><td>27601</td><td>919-555-0109</td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td>35.78</td><td>-78.64</td><td><span class="empty">(blank)</span></td><td>Illustrative</td><td>not applicable</td><td>2026-11-30</td></tr><tr><th scope="row">Example Nursing Home 01</th><td>Nursing Homes</td><td>1000 Example Pkwy</td><td>Albany</td><td>NY</td><td>12207</td><td>518-555-0110</td><td>https://example.com</td><td>10XXXXXXXX</td><td>XXXXXX</td><td>42.65</td><td>-73.75</td><td>Long-term care</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Nursing Home 02</th><td>Nursing Homes</td><td>1100 Sample Ter</td><td>Madison</td><td>WI</td><td>53703</td><td>608-555-0111</td><td>https://example.org</td><td><span class="empty">(blank)</span></td><td><span class="empty">(blank)</span></td><td>43.07</td><td>-89.38</td><td>Long-term care; Respite care</td><td>Illustrative</td><td>unmatched</td><td>2026-11-30</td></tr><tr><th scope="row">Example Nursing Home 03</th><td>Nursing Homes</td><td>1200 Demo Sq</td><td>Hartford</td><td>CT</td><td>06103</td><td>860-555-0112</td><td><span class="empty">(blank)</span></td><td>10XXXXXXXX</td><td>XXXXXX</td><td>41.77</td><td>-72.67</td><td>Long-term care</td><td>Illustrative</td><td>matched</td><td>2026-11-30</td></tr></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>Field dictionary</h2>
+        <p class="note"><span class="ph">[PLACEHOLDER: add the source and the known limitations of each field for the launch dataset]</span></p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Meaning and format of each field in the sample</caption>
+            <thead>
+              <tr><th scope="col">Field</th><th scope="col">Meaning</th><th scope="col">Format</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><code>facility_name</code></th><td>Name of the facility</td><td>Text</td></tr>
+              <tr><th scope="row"><code>facility_type</code></th><td>Facility category</td><td>Text, one of the listed categories</td></tr>
+              <tr><th scope="row"><code>street_address</code></th><td>Street address line</td><td>Text</td></tr>
+              <tr><th scope="row"><code>city</code></th><td>City</td><td>Text</td></tr>
+              <tr><th scope="row"><code>state</code></th><td>US state</td><td>Two-letter code</td></tr>
+              <tr><th scope="row"><code>zip</code></th><td>ZIP code</td><td>Text, five digits, leading zeros kept</td></tr>
+              <tr><th scope="row"><code>phone</code></th><td>Main phone number</td><td>Text, blank when not found</td></tr>
+              <tr><th scope="row"><code>website</code></th><td>Facility website link</td><td>URL, blank when not found</td></tr>
+              <tr><th scope="row"><code>npi</code></th><td>National Provider Identifier</td><td>Text, ten digits, blank when no match</td></tr>
+              <tr><th scope="row"><code>cms_certification_number</code></th><td>CMS Certification Number</td><td>Text, six characters, blank when not applicable</td></tr>
+              <tr><th scope="row"><code>latitude</code>, <code>longitude</code></th><td>Map coordinates</td><td>Decimal degrees</td></tr>
+              <tr><th scope="row"><code>services</code></th><td>Services the facility lists</td><td>Text, items separated by semicolons</td></tr>
+              <tr><th scope="row"><code>source</code></th><td>Where the record came from</td><td>Text</td></tr>
+              <tr><th scope="row"><code>match_status</code></th><td>Result of NPI or CMS matching</td><td><code>matched</code>, <code>unmatched</code>, or <code>not applicable</code></td></tr>
+              <tr><th scope="row"><code>last_checked_date</code></th><td>Date the record was last checked</td><td>Date as YYYY-MM-DD</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Limits of this sample</h2>
+        <ul class="plain-list">
+          <li>The rows are made up. They show the layout, not the quality or coverage of the dataset.</li>
+          <li>Blank cells are shown on purpose. Real records also have missing optional fields.</li>
+          <li>Identifiers are masked with the letter X. Real deliveries carry full identifiers where a match exists.</li>
+          <li>A sample from the dataset itself is available on request for your category and geography.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-row">
+        <div>
+          <h2>Want rows from the dataset itself?</h2>
+          <p>Request a sample for your category and geography.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="contact.html?intent=sample">Request a Sample</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand">Healthcare Facility Data</p>
+        <p>US healthcare facility datasets and custom data processing, delivered as CSV or Excel.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <p>Datasets describe facilities, not people. They are a point-in-time record and are not guaranteed to be complete.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>

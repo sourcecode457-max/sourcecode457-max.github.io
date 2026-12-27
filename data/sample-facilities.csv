@@ -1,0 +1,13 @@
+facility_name,facility_type,street_address,city,state,zip,phone,website,npi,cms_certification_number,latitude,longitude,services,source,match_status,last_checked_date
+Example Home Health Agency 01,Home Health,100 Example St,Springfield,IL,62701,217-555-0101,https://example.com,10XXXXXXXX,XXXXXX,39.80,-89.64,Skilled nursing; Physical therapy,Illustrative,matched,2026-11-30
+Example Home Health Agency 02,Home Health,200 Sample Ave,Boston,MA,02108,617-555-0102,https://example.org,10XXXXXXXX,XXXXXX,42.36,-71.06,Skilled nursing; Home health aide,Illustrative,matched,2026-11-30
+Example Home Health Agency 03,Home Health,300 Demo Blvd,Austin,TX,78701,512-555-0103,,,,30.27,-97.74,Occupational therapy,Illustrative,unmatched,2026-11-30
+Example Skilled Nursing Center 01,Skilled Nursing,400 Example Rd,Columbus,OH,43215,614-555-0104,https://example.net,10XXXXXXXX,XXXXXX,39.96,-83.00,Short-term rehabilitation; Long-term care,Illustrative,matched,2026-11-30
+Example Skilled Nursing Center 02,Skilled Nursing,500 Sample Ln,Phoenix,AZ,85004,602-555-0105,https://example.com,10XXXXXXXX,XXXXXX,33.45,-112.07,Short-term rehabilitation,Illustrative,matched,2026-11-30
+Example Skilled Nursing Center 03,Skilled Nursing,600 Demo Way,Denver,CO,80202,303-555-0106,,10XXXXXXXX,XXXXXX,39.75,-104.99,Long-term care,Illustrative,matched,2026-11-30
+Example Assisted Living Community 01,Assisted Living,700 Example Ct,Tampa,FL,33602,813-555-0107,https://example.org,,,27.95,-82.46,Assisted living; Memory care,Illustrative,not applicable,2026-11-30
+Example Assisted Living Community 02,Assisted Living,800 Sample Dr,Portland,OR,97204,503-555-0108,https://example.net,,,45.52,-122.68,Assisted living,Illustrative,not applicable,2026-11-30
+Example Assisted Living Community 03,Assisted Living,900 Demo Pl,Raleigh,NC,27601,919-555-0109,,,,35.78,-78.64,,Illustrative,not applicable,2026-11-30
+Example Nursing Home 01,Nursing Homes,1000 Example Pkwy,Albany,NY,12207,518-555-0110,https://example.com,10XXXXXXXX,XXXXXX,42.65,-73.75,Long-term care,Illustrative,matched,2026-11-30
+Example Nursing Home 02,Nursing Homes,1100 Sample Ter,Madison,WI,53703,608-555-0111,https://example.org,,,43.07,-89.38,Long-term care; Respite care,Illustrative,unmatched,2026-11-30
+Example Nursing Home 03,Nursing Homes,1200 Demo Sq,Hartford,CT,06103,860-555-0112,,10XXXXXXXX,XXXXXX,41.77,-72.67,Long-term care,Illustrative,matched,2026-11-30

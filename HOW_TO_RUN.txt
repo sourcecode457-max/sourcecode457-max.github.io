@@ -1,0 +1,57 @@
+HOW TO RUN: Healthcare Facility Data website
+Last updated: 2026-12-27
+
+WHAT THIS IS
+  A static sales website. No server code and no database.
+  Live address: https://sourcecode457-max.github.io
+  GitHub Pages serves it all day, every day. This PC does not need to be on.
+  The site shows counts only. No facility records are in this folder.
+
+NEEDS
+  Python 3.11 or newer (standard library only, nothing to install).
+
+BUILD THE PAGES
+  Run from this folder:
+      python build.py
+  It reads site.json, src\ and data\, then writes the .html files, sitemap.xml and robots.txt
+  in this folder. It also checks every link and lists every placeholder that is left.
+  Good result: the last line says "build end ok" and "broken: 0".
+  Log: logs\build-<date>.log
+
+PREVIEW ON THIS PC
+  1. Run:   python -m http.server 5090 --bind 127.0.0.1
+  2. Open:  http://127.0.0.1:5090
+  3. Stop the preview with Ctrl+C.
+
+PUBLISH A CHANGE
+  1. Edit src\pages\<page>.html or site.json.
+  2. python build.py
+  3. Check the preview.
+  4. git add -A
+     git commit -m "Describe the change"
+     git push origin main
+  5. Wait about one minute, then reload the live address.
+
+REFRESH THE COUNTS (map, categories, fill rates)
+  The count files in data\ are written by a script in the facility-master project.
+  It opens the listings file read-only and writes counts only.
+  From the facility-master folder:
+      py -3 site_category_counts.py --db output\listings\<build>\listings.sqlite --site-data <this folder>\data
+  Option: --min-category 1000   smallest category shown on the site
+  Then run python build.py here and publish.
+  The build stops with a clear message if the state counts or category counts do not add up.
+
+CHANGE KEY SETTINGS
+  Site name, contact email, prices, page titles:  site.json
+  Menu and footer:                                src\layout.html
+  Colours and spacing:                            top of assets\styles.css
+
+ONE-TIME SETUP (already done on this PC)
+  - SSH key for GitHub: id_ed25519_github in the user's .ssh folder.
+  - The .ssh config file sends github.com to that key.
+  - Git identity is set for this repo only (GitHub no-reply address).
+  - Test the login with:   ssh -T git@github.com
+
+CHECK THAT IT IS LIVE
+  curl -s -o NUL -w "%{http_code}" https://sourcecode457-max.github.io/
+  Expected result: 200

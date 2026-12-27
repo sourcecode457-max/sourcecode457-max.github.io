@@ -1,0 +1,174 @@
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <p class="eyebrow">US healthcare facility data</p>
+          <h1>Structured US Healthcare Facility Data, Ready for Your Workflow</h1>
+          <p class="lead">Facility datasets, data matching, and custom web research for healthcare directories and data teams.</p>
+          <div class="actions">
+            <a class="button primary" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+            <a class="button" href="{{root}}contact.html?intent=custom">Discuss a Custom Dataset</a>
+          </div>
+          <ul class="hero-points">
+            <li>{{icon:check}} Delivered as CSV or Excel</li>
+            <li>{{icon:check}} Field definitions and source notes included</li>
+            <li>{{icon:check}} {{total_records}} facility listings, each linked to an NPI</li>
+          </ul>
+        </div>
+        <figure class="preview-card" aria-label="Preview of the dataset layout">
+          <div class="preview-bar">
+            <span class="preview-title">facilities.csv</span>
+            <span class="tag">Illustrative</span>
+          </div>
+          <div class="table-wrap">
+            {{sample_preview}}
+          </div>
+          <figcaption>Made-up rows that show the layout. They are not real facilities.
+            <a href="{{root}}sample-dataset.html">See the full sample</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="shell">
+        <h2 class="sr-only">The database in numbers</h2>
+        {{stats}}
+        <p class="note note-flush">Counts taken on {{counted_on}}. <a href="{{root}}healthcare-data.html#categories">See counts for every category</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <div class="section-head">
+          <h2>Coverage by state</h2>
+          <a class="card-link" href="{{root}}healthcare-data.html#coverage">Coverage details</a>
+        </div>
+        <p class="section-lead">Number of facility listings with an NPI link in each state. Darker tiles have more records. The map shows counts only.</p>
+        {{state_map}}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Who this helps</h2>
+        <p class="section-lead">Teams that need facility records in a consistent shape, without building the collection and cleaning work in house.</p>
+        <ul class="cards cards-4">
+          <li class="card">
+            <span class="icon-tile">{{icon:directory}}</span>
+            <h3>Healthcare directories</h3>
+            <p>Fill and maintain facility listings with consistent names, addresses, and contact fields.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile">{{icon:megaphone}}</span>
+            <h3>Marketing agencies</h3>
+            <p>Build facility lists by category and geography for healthcare clients.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile">{{icon:chart}}</span>
+            <h3>Research teams</h3>
+            <p>Start analysis from structured records with documented fields and sources.</p>
+          </li>
+          <li class="card">
+            <span class="icon-tile">{{icon:database}}</span>
+            <h3>Data businesses</h3>
+            <p>Add a healthcare facility layer, or hand off matching and cleanup work.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>What you can get</h2>
+        <ul class="cards cards-3">
+          <li class="card">
+            <span class="icon-tile">{{icon:table}}</span>
+            <h3>US Healthcare Facility Dataset</h3>
+            <p>A structured dataset you can filter by facility category, supplied with field definitions, source notes, and a last-checked date.</p>
+            <a class="card-link" href="{{root}}healthcare-data.html">See categories and fields</a>
+          </li>
+          <li class="card">
+            <span class="icon-tile">{{icon:workflow}}</span>
+            <h3>Custom data processing</h3>
+            <p>Website extraction, cleaning, deduplication, normalization, and NPI or CMS matching where applicable.</p>
+            <a class="card-link" href="{{root}}data-processing.html">See processing services</a>
+          </li>
+          <li class="card">
+            <span class="icon-tile">{{icon:refresh}}</span>
+            <h3>Enrichment and refreshes</h3>
+            <p>Optional extra fields and periodic refresh work, based on your requirements.</p>
+            <a class="card-link" href="{{root}}contact.html?intent=custom">Discuss your requirements</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Why teams use structured facility data</h2>
+        <ul class="cards cards-3">
+          <li class="benefit">
+            <h3>Consistent records</h3>
+            <p>Every row follows one column layout, so the file loads into your database or spreadsheet without reshaping.</p>
+          </li>
+          <li class="benefit">
+            <h3>Less manual research</h3>
+            <p>Collection, cleanup, and deduplication are done before delivery, so your team spends its time using the data.</p>
+          </li>
+          <li class="benefit">
+            <h3>Clear about what the data is</h3>
+            <p>A field dictionary, source notes, and known limitations come with each delivery, so you know what you are working with.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>How the data is prepared</h2>
+        <p class="section-lead">The same steps apply to the facility dataset and to custom projects.</p>
+        <ol class="steps">
+          <li><span class="step-num">1</span><h3>Collect</h3><p>Gather facility records from public business listings.</p></li>
+          <li><span class="step-num">2</span><h3>Clean</h3><p>Normalize names, addresses, phone numbers, and website links.</p></li>
+          <li><span class="step-num">3</span><h3>Deduplicate</h3><p>Merge repeated records and count what was removed.</p></li>
+          <li><span class="step-num">4</span><h3>Match</h3><p>Link records to NPI and CMS identifiers where a match applies.</p></li>
+          <li><span class="step-num">5</span><h3>Review</h3><p>Check a sample by hand and record the date and method.</p></li>
+          <li><span class="step-num">6</span><h3>Deliver</h3><p>Send CSV or Excel with a field dictionary and a counts summary.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="section-head">
+          <h2>Pricing</h2>
+          <a class="card-link" href="{{root}}healthcare-data.html#pricing">Full pricing details</a>
+        </div>
+        {{pricing_cards}}
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <div class="callout">
+          <h2>What we do not claim</h2>
+          <ul class="plain-list">
+            <li>The data is not guaranteed to be complete. Some fields are missing on some records.</li>
+            <li>The data is a point-in-time record with a last-checked date. It is not real time.</li>
+            <li>Not every record is checked by hand. A sample is reviewed, and the method is shared with you.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-row">
+        <div>
+          <h2>See the data before you commit</h2>
+          <p>Ask for a sample for your category and geography, or tell us about a custom dataset.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+          <a class="button on-dark" href="{{root}}contact.html?intent=custom">Discuss a Custom Dataset</a>
+        </div>
+      </div>
+    </section>

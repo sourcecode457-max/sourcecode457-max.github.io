@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page_title}}</title>
+  <meta name="description" content="{{description}}">
+  {{robots}}<link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{site_name}}">
+  <meta property="og:title" content="{{page_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{root}}assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="{{root}}index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#0b1f3a"/>
+          <path d="M8 11h16M8 16h16M8 21h16M14 8v16" stroke="#5eead4" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>{{site_name}}</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        {{nav}}
+        <a class="button primary small" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand">{{site_name}}</p>
+        <p>US healthcare facility datasets and custom data processing, delivered as CSV or Excel.</p>
+      </div>
+      <nav aria-label="Footer">
+        {{footer_nav}}
+        <a href="{{root}}contact.html">Contact</a>
+      </nav>
+      <div>
+        <p>Datasets describe facilities, not people. They are a point-in-time record and are not guaranteed to be complete.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{root}}assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+    <section class="page-head">
+      <div class="shell">
+        <p class="eyebrow">Sample</p>
+        <h1>Sample Dataset</h1>
+        <p class="lead">See the column layout and the kind of values each field holds before you request a sample for your own category.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="notice" role="note">
+          <strong>Illustrative sample.</strong>
+          These {{sample_row_count}} rows are made up to show the layout. They are not real facilities. Names, addresses, phone numbers, websites, and identifiers are placeholders.
+        </div>
+        <div class="section-head">
+          <h2>Sample rows</h2>
+          <a class="button small" href="{{root}}data/sample-facilities.csv" download>Download sample CSV</a>
+        </div>
+        <p class="muted">{{sample_row_count}} rows, {{sample_column_count}} columns. Scroll sideways to see every column.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Sample rows">
+          {{sample_table}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="shell">
+        <h2>Field dictionary</h2>
+        <p class="note"><span class="ph">[PLACEHOLDER: add the source and the known limitations of each field for the launch dataset]</span></p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Meaning and format of each field in the sample</caption>
+            <thead>
+              <tr><th scope="col">Field</th><th scope="col">Meaning</th><th scope="col">Format</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><code>facility_name</code></th><td>Name of the facility</td><td>Text</td></tr>
+              <tr><th scope="row"><code>facility_type</code></th><td>Facility category</td><td>Text, one of the listed categories</td></tr>
+              <tr><th scope="row"><code>street_address</code></th><td>Street address line</td><td>Text</td></tr>
+              <tr><th scope="row"><code>city</code></th><td>City</td><td>Text</td></tr>
+              <tr><th scope="row"><code>state</code></th><td>US state</td><td>Two-letter code</td></tr>
+              <tr><th scope="row"><code>zip</code></th><td>ZIP code</td><td>Text, five digits, leading zeros kept</td></tr>
+              <tr><th scope="row"><code>phone</code></th><td>Main phone number</td><td>Text, blank when not found</td></tr>
+              <tr><th scope="row"><code>website</code></th><td>Facility website link</td><td>URL, blank when not found</td></tr>
+              <tr><th scope="row"><code>npi</code></th><td>National Provider Identifier</td><td>Text, ten digits, blank when no match</td></tr>
+              <tr><th scope="row"><code>cms_certification_number</code></th><td>CMS Certification Number</td><td>Text, six characters, blank when not applicable</td></tr>
+              <tr><th scope="row"><code>latitude</code>, <code>longitude</code></th><td>Map coordinates</td><td>Decimal degrees</td></tr>
+              <tr><th scope="row"><code>services</code></th><td>Services the facility lists</td><td>Text, items separated by semicolons</td></tr>
+              <tr><th scope="row"><code>source</code></th><td>Where the record came from</td><td>Text</td></tr>
+              <tr><th scope="row"><code>match_status</code></th><td>Result of NPI or CMS matching</td><td><code>matched</code>, <code>unmatched</code>, or <code>not applicable</code></td></tr>
+              <tr><th scope="row"><code>last_checked_date</code></th><td>Date the record was last checked</td><td>Date as YYYY-MM-DD</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Limits of this sample</h2>
+        <ul class="plain-list">
+          <li>The rows are made up. They show the layout, not the quality or coverage of the dataset.</li>
+          <li>Blank cells are shown on purpose. Real records also have missing optional fields.</li>
+          <li>Identifiers are masked with the letter X. Real deliveries carry full identifiers where a match exists.</li>
+          <li>A sample from the dataset itself is available on request for your category and geography.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-row">
+        <div>
+          <h2>Want rows from the dataset itself?</h2>
+          <p>Request a sample for your category and geography.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="{{root}}contact.html?intent=sample">Request a Sample</a>
+        </div>
+      </div>
+    </section>

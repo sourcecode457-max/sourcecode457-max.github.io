@@ -1,0 +1,87 @@
+{
+  "site_name": "Healthcare Facility Data",
+  "base_url": "https://sourcecode457-max.github.io",
+  "base_path": "/",
+  "contact_email": "",
+  "pricing": [
+    {
+      "name": "Single Category",
+      "price": "$199",
+      "size": "Up to 10,000 records, or one category",
+      "detail": "One facility category for the geography you choose.",
+      "volume": "up-to-10k"
+    },
+    {
+      "name": "Multi-Category",
+      "price": "$999",
+      "size": "Up to 100,000 records",
+      "detail": "Several facility categories in one delivery.",
+      "volume": "up-to-100k"
+    },
+    {
+      "name": "Full Database",
+      "price": "$2,999",
+      "size": "500,000+ records",
+      "detail": "Every category in the NPI-linked database.",
+      "volume": "up-to-500k"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "nav_label": "Home",
+      "title": "Structured US Healthcare Facility Data",
+      "description": "Facility datasets, data matching, and custom web research for healthcare directories and data teams. Delivered as CSV or Excel with field definitions.",
+      "in_nav": true,
+      "in_sitemap": true
+    },
+    {
+      "file": "healthcare-data.html",
+      "nav_label": "Healthcare Data",
+      "title": "US Healthcare Facility Dataset",
+      "description": "Facility categories, available fields, delivery formats, and known limitations of the US healthcare facility dataset.",
+      "in_nav": true,
+      "in_sitemap": true
+    },
+    {
+      "file": "data-processing.html",
+      "nav_label": "Data Processing",
+      "title": "Healthcare Data Processing Services",
+      "description": "Website data extraction, cleaning, deduplication, NPI and CMS matching where applicable, enrichment, and custom field extraction.",
+      "in_nav": true,
+      "in_sitemap": true
+    },
+    {
+      "file": "sample-dataset.html",
+      "nav_label": "Sample Dataset",
+      "title": "Sample Dataset and Field Dictionary",
+      "description": "An illustrative sample of the facility dataset layout, with a field dictionary and the limits of the sample.",
+      "in_nav": true,
+      "in_sitemap": true
+    },
+    {
+      "file": "about.html",
+      "nav_label": "About",
+      "title": "About",
+      "description": "How the healthcare facility data work is done: sources, cleaning, matching, review, and delivery.",
+      "in_nav": true,
+      "in_sitemap": true
+    },
+    {
+      "file": "contact.html",
+      "nav_label": "Contact",
+      "title": "Request a Sample or Quote",
+      "description": "Request a sample dataset or discuss a custom healthcare facility dataset or data-processing project.",
+      "in_nav": false,
+      "in_sitemap": true
+    },
+    {
+      "file": "404.html",
+      "nav_label": "",
+      "title": "Page not found",
+      "description": "This page does not exist.",
+      "in_nav": false,
+      "in_sitemap": false
+    }
+  ]
+}

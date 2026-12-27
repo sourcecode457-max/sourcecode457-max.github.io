@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a Sample or Quote | Healthcare Facility Data</title>
+  <meta name="description" content="Request a sample dataset or discuss a custom healthcare facility dataset or data-processing project.">
+  <link rel="canonical" href="https://sourcecode457-max.github.io/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Healthcare Facility Data">
+  <meta property="og:title" content="Request a Sample or Quote | Healthcare Facility Data">
+  <meta property="og:description" content="Request a sample dataset or discuss a custom healthcare facility dataset or data-processing project.">
+  <meta property="og:url" content="https://sourcecode457-max.github.io/contact.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#0b1f3a"/>
+          <path d="M8 11h16M8 16h16M8 21h16M14 8v16" stroke="#5eead4" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>Healthcare Facility Data</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a class="button primary small" href="contact.html?intent=sample">Request a Sample</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="shell">
+        <p class="eyebrow">Contact</p>
+        <h1>Request a Sample or Quote</h1>
+        <p class="lead">Tell us what you need. The more specific the category, geography, and fields, the more useful the sample.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell contact-grid">
+        <form id="inquiry-form" class="form" novalidate data-email="">
+          <p class="form-intro">Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required. This form opens your email app with the details filled in. This website does not send or store anything.</p>
+
+          <div class="field">
+            <label for="f-type">Inquiry type *</label>
+            <select id="f-type" name="type" required aria-describedby="f-type-error">
+              <option value="">Choose one</option>
+              <option value="sample">Request a sample</option>
+              <option value="custom">Discuss a custom dataset</option>
+              <option value="processing">Data processing project</option>
+              <option value="other">Other question</option>
+            </select>
+            <p class="error" id="f-type-error" hidden></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-company">Company *</label>
+              <input id="f-company" name="company" type="text" maxlength="120" autocomplete="organization" required aria-describedby="f-company-error">
+              <p class="error" id="f-company-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Work email *</label>
+              <input id="f-email" name="email" type="email" maxlength="160" autocomplete="email" required aria-describedby="f-email-error">
+              <p class="error" id="f-email-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-category">Facility category *</label>
+              <input id="f-category" name="category" type="text" maxlength="160" required aria-describedby="f-category-hint f-category-error">
+              <p class="hint" id="f-category-hint">For example: Home health care service, Nursing home. See the <a href="healthcare-data.html#categories">category list</a>.</p>
+              <p class="error" id="f-category-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-volume">Approximate record count *</label>
+              <select id="f-volume" name="volume" required aria-describedby="f-volume-error">
+                <option value="">Choose one</option>
+                <option value="up-to-10k">Up to 10,000</option>
+                <option value="up-to-100k">Up to 100,000</option>
+                <option value="up-to-500k">Up to 500,000</option>
+                <option value="not-sure">Not sure yet</option>
+              </select>
+              <p class="error" id="f-volume-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-geography">Geography *</label>
+            <input id="f-geography" name="geography" type="text" maxlength="120" required aria-describedby="f-geography-hint f-geography-error">
+            <p class="hint" id="f-geography-hint">For example: Texas and Florida, or all US states.</p>
+            <p class="error" id="f-geography-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="f-fields">Required fields *</label>
+            <textarea id="f-fields" name="fields" rows="2" maxlength="300" required aria-describedby="f-fields-hint f-fields-error"></textarea>
+            <p class="hint" id="f-fields-hint">For example: name, address, phone, website, NPI.</p>
+            <p class="error" id="f-fields-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="f-use">Intended use *</label>
+            <textarea id="f-use" name="use" rows="2" maxlength="300" required aria-describedby="f-use-hint f-use-error"></textarea>
+            <p class="hint" id="f-use-hint">For example: listings for a senior-care directory.</p>
+            <p class="error" id="f-use-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="4" maxlength="500" aria-describedby="f-message-hint"></textarea>
+            <p class="hint" id="f-message-hint">Optional. Do not include patient information or other sensitive personal data.</p>
+          </div>
+
+          <button class="button primary" type="submit">Prepare Email</button>
+
+          <div id="inquiry-result" class="result" hidden>
+            <p id="inquiry-result-text" role="status"></p>
+            <label for="inquiry-text">Inquiry text</label>
+            <textarea id="inquiry-text" rows="10" readonly></textarea>
+            <button id="inquiry-copy" class="button small" type="button">Copy inquiry text</button>
+            <span id="inquiry-copy-status" class="muted" role="status"></span>
+          </div>
+        </form>
+
+        <aside class="contact-aside">
+          <h2>Email</h2>
+          <p><span class="ph">[PLACEHOLDER: business email address]</span></p>
+
+          <h2>What happens next</h2>
+          <ol class="plain-list numbered">
+            <li>We reply to confirm the category, geography, and fields.</li>
+            <li>We agree the scope of a sample or a paid pilot.</li>
+            <li>You review the sample against the agreed acceptance criteria.</li>
+          </ol>
+
+          <h2>Pricing</h2>
+          <p>Dataset prices start at $199. See <a href="healthcare-data.html#pricing">pricing</a>.</p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand">Healthcare Facility Data</p>
+        <p>US healthcare facility datasets and custom data processing, delivered as CSV or Excel.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="healthcare-data.html">Healthcare Data</a>
+        <a href="data-processing.html">Data Processing</a>
+        <a href="sample-dataset.html">Sample Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <p>Datasets describe facilities, not people. They are a point-in-time record and are not guaranteed to be complete.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
